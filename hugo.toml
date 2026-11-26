@@ -4,7 +4,7 @@ title = 'FoixGrass Festival'
 theme = "paper"
 
 [params]
-  description = "Festival de Bluegrass en Ariège — 20 au 23 Août 2026 — Ganac (09)"
+  description = "FoixGrass — Festival de Bluegrass en Ariège · Bal Foix Grass le 11 décembre 2026 à Ganac · Festival du 18 au 22 août 2027"
   images = ["img/logo-foixgrass.jpeg"]
   favicon = "favicon.ico"
   appleTouchIcon = "apple-touch-icon.png"

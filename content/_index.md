@@ -1,6 +1,7 @@
 ---
 title: "FoixGrass — Festival de Bluegrass en Ariège"
-description: "Festival de Bluegrass · 20–23 Août 2026 · Ganac, Ariège (09)"
-date: 2026-05-01
+description: "Bal Foix Grass · Vendredi 11 décembre dès 19h30 · Salle des fêtes de Ganac (09) · Concert Lazy Grass String Band + Bal Old-Time avec caller · Festival 2027 : 18–22 août"
+ogimage: "img/bal-2026-og.jpg"
+date: 2026-11-26
 draft: false
 ---

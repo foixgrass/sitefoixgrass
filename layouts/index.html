@@ -1,7 +1,8 @@
 {{ define "main" }}
 
 <!-- ═══════════════════════════════════════════════════
-     FOIXGRASS FESTIVAL — Page principale
+     FOIXGRASS FESTIVAL — Page d'accueil (MAJ 26/11/2026 : Bal 11 déc + édition 2027)
+     L'édition 2026 est archivée dans layouts/_default/edition-2026.html (→ /edition-2026/)
      Charte : jaune #F7E600 · rouge #E82000 · bleu #1E3FA8 · noir #1A1A1A
 ═══════════════════════════════════════════════════ -->
 
@@ -638,1326 +639,484 @@
 
 <div class="fg-page">
 
-<!-- ═══════════════════════════
-     HERO
-═══════════════════════════ -->
-<section id="festival" style="scroll-margin-top: 64px;">
-  <img src="img/logo-foixgrass.jpeg" alt="Logo FoixGrass Festival" class="hero-logo">
-
-  <h1 class="hero-title">FoixGrass</h1>
-  <p class="hero-subtitle">Festival de Bluegrass</p>
-  <p class="hero-lieu">📍 Ganac, Ariège (09) — 19 · 20 · 21 · 22 · 23 Août 2026</p>
-
-  <hr class="hero-divider">
-
-  <p class="hero-tagline">
-    Cinq jours de musique trad américaine au pied des Pyrénées — bluegrass, old-time, cajun et country dans le village de Ganac, en plein cœur de l'Ariège.
-  </p>
-
-  <div class="hero-ctas">
-    <a href="#billetterie" class="fg-btn fg-btn-primary">🎟 Prendre mes billets</a>
-    <a href="#don" class="fg-btn fg-btn-secondary">❤️ Soutenir le festival</a>
-  </div>
-
-  <div class="hero-partners">
-    <p class="hero-partners-label">Avec le soutien de</p>
-    <div class="hero-partners-main">
-      <a class="hero-partner-main" href="https://labrasseriedelafourche.fr/" target="_blank" rel="noopener" title="Brasserie de la Fourche">
-        <img src="img/partner-brasserie-fourche.jpg" alt="Brasserie de la Fourche" class="pm-badge">
-      </a>
-      <a class="hero-partner-main" href="https://bluegrassoulet.wixsite.com/bluegrassoulet" target="_blank" rel="noopener" title="Bluegrassoulet">
-        <img src="img/bluegrassoulet-yellow.jpg" alt="Bluegrassoulet">
-      </a>
-    </div>
-    <span class="hero-partner-main-tag">Partenaires principaux</span>
-    <div class="hero-partners-logos">
-      <a href="https://france-bluegrass.fr/" target="_blank" rel="noopener" title="FBMA – France Bluegrass Music Association">
-        <img src="img/fbma-logo-menu.png" alt="FBMA – France Bluegrass Music Association" class="logo-badge">
-      </a>
-      <a href="https://toulousefolksociety.fr/" target="_blank" rel="noopener" title="Toulouse Folk Society">
-        <img src="img/logo-tfs.png" alt="Toulouse Folk Society" class="logo-badge">
-      </a>
-      <a href="https://foixgrass.festicar.io/" target="_blank" rel="noopener" title="Festicar — Covoiturage du festival">
-        <img src="img/partner-festicar.png" alt="Festicar — covoiturage du festival">
-      </a>
-      <a href="https://www.guide-toulouse-pyrenees.com/fr/tourisme/se-restaurer/restaurants/foix-119/noi-8691.html" target="_blank" rel="noopener" title="Le Noi — Restaurant à Foix">
-        <img src="img/partner-le-noi.jpg" alt="Le Noi" class="logo-badge">
-      </a>
-      <span title="Canon Canon">
-        <img src="img/partner-canon-canon.png" alt="Canon Canon">
-      </span>
-      <a href="https://www.instagram.com/lepassetemps.foix/" target="_blank" rel="noopener" title="Le Passe-Temps — Foix">
-        <img src="img/partner-passe-temps.jpg" alt="Le Passe-Temps" class="logo-rounded">
-      </a>
-      <a href="https://www.youtube.com/@raws31" target="_blank" rel="noopener" title="Raws">
-        <img src="img/partner-raws.jpg" alt="Raws" class="logo-rounded">
-      </a>
-    </div>
-  </div>
-</section>
-
-<!-- ═══════════════════════════
-     ARTISTES — Grille + Modals
-═══════════════════════════ -->
-<section id="artistes" style="scroll-margin-top: 64px;">
-  <div class="artistes-header">
-    <p class="fg-section-sub">Nos Artistes</p>
-    <h2 class="fg-section-title">Lineup 2026</h2>
-    <p class="artistes-hint">↓ Cliquez sur une affiche pour découvrir l'artiste ↓</p>
-  </div>
-
-  <div class="artistes-grid">
-
-    <div class="artiste-card" onclick="openModal('modal-ashlee')" role="button" tabindex="0" aria-label="Ashlee Watkins & Andrew Small">
-      <div class="artiste-card-img">
-        <img src="img/ashlee-andrew.png" alt="Ashlee Watkins & Andrew Small" loading="lazy">
-        <div class="artiste-card-overlay"><span>Découvrir →</span></div>
-      </div>
-      <div class="artiste-card-name">Ashlee Watkins &amp; Andrew Small</div>
-    </div>
-
-    <div class="artiste-card" onclick="openModal('modal-powell')" role="button" tabindex="0" aria-label="Dirk & Amélia Powell · Nadine Landry · Sammy Lind">
-      <div class="artiste-card-img">
-        <img src="img/powell-landry-lind.png" alt="Dirk & Amélia Powell · Nadine Landry · Sammy Lind" loading="lazy">
-        <div class="artiste-card-overlay"><span>Découvrir →</span></div>
-      </div>
-      <div class="artiste-card-name">Dirk &amp; Amélia Powell · Nadine Landry &amp; Sammy Lind</div>
-    </div>
-
-    <div class="artiste-card" onclick="openModal('modal-ginger')" role="button" tabindex="0" aria-label="La Famille Ginger">
-      <div class="artiste-card-img">
-        <img src="img/la-famille-ginger.png" alt="La Famille Ginger" loading="lazy">
-        <div class="artiste-card-overlay"><span>Découvrir →</span></div>
-      </div>
-      <div class="artiste-card-name">La Famille Ginger</div>
-    </div>
-
-    <div class="artiste-card" onclick="openModal('modal-baked-beans')" role="button" tabindex="0" aria-label="Baked Beans">
-      <div class="artiste-card-img">
-        <img src="img/Baked%20Beans%20affiche.png" alt="Baked Beans" loading="lazy">
-        <div class="artiste-card-overlay"><span>Découvrir →</span></div>
-      </div>
-      <div class="artiste-card-name">Baked Beans</div>
-    </div>
-
-    <div class="artiste-card" onclick="openModal('modal-dcc')" role="button" tabindex="0" aria-label="Dublin Country Club">
-      <div class="artiste-card-img">
-        <img src="img/dublin-country-club.png" alt="Dublin Country Club" loading="lazy">
-        <div class="artiste-card-overlay"><span>Découvrir →</span></div>
-      </div>
-      <div class="artiste-card-name">Dublin Country Club</div>
-    </div>
-
-    <div class="artiste-card" onclick="openModal('modal-sweet-potato')" role="button" tabindex="0" aria-label="Sweet Potato Vine">
-      <div class="artiste-card-img">
-        <img src="img/sweet-potato-vine.png" alt="Sweet Potato Vine" loading="lazy">
-        <div class="artiste-card-overlay"><span>Découvrir →</span></div>
-      </div>
-      <div class="artiste-card-name">Sweet Potato Vine</div>
-    </div>
-
-    <div class="artiste-card" onclick="openModal('modal-doblo')" role="button" tabindex="0" aria-label="Doblo Mountain Boys">
-      <div class="artiste-card-img">
-        <img src="img/doblo-mountain-boys.png" alt="Doblo Mountain Boys" loading="lazy">
-        <div class="artiste-card-overlay"><span>Découvrir →</span></div>
-      </div>
-      <div class="artiste-card-name">Doblo Mountain Boys</div>
-    </div>
-
-    <div class="artiste-card" onclick="openModal('modal-tin-pot')" role="button" tabindex="0" aria-label="Tin Pot">
-      <div class="artiste-card-img">
-        <img src="img/tin-pot.png" alt="Tin Pot" loading="lazy">
-        <div class="artiste-card-overlay"><span>Découvrir →</span></div>
-      </div>
-      <div class="artiste-card-name">Tin Pot</div>
-    </div>
-
-    <div class="artiste-card" onclick="openModal('modal-bluegrass-fire')" role="button" tabindex="0" aria-label="Bluegrass Fire">
-      <div class="artiste-card-img">
-        <img src="img/bluegrass-fire.png" alt="Bluegrass Fire" loading="lazy">
-        <div class="artiste-card-overlay"><span>Découvrir →</span></div>
-      </div>
-      <div class="artiste-card-name">Bluegrass Fire</div>
-    </div>
-
-    <div class="artiste-card" onclick="openModal('modal-dear-a')" role="button" tabindex="0" aria-label="Dear A.">
-      <div class="artiste-card-img">
-        <img src="img/dear-a.png" alt="Dear A." loading="lazy">
-        <div class="artiste-card-overlay"><span>Découvrir →</span></div>
-      </div>
-      <div class="artiste-card-name">Dear A.</div>
-    </div>
-
-    <div class="artiste-card" onclick="openModal('modal-rural-singers')" role="button" tabindex="0" aria-label="Rural Singers">
-      <div class="artiste-card-img">
-        <img src="img/rural-singers.png" alt="Rural Singers" loading="lazy">
-        <div class="artiste-card-overlay"><span>Découvrir →</span></div>
-      </div>
-      <div class="artiste-card-name">Rural Singers</div>
-    </div>
-
-    <div class="artiste-card" onclick="openModal('modal-stella')" role="button" tabindex="0" aria-label="Stella Might Come">
-      <div class="artiste-card-img">
-        <img src="img/stella-might-come.png" alt="Stella Might Come" loading="lazy">
-        <div class="artiste-card-overlay"><span>Découvrir →</span></div>
-      </div>
-      <div class="artiste-card-name">Stella Might Come</div>
-    </div>
-
-
-  </div>
-</section>
-
-<!-- ═══ MODAL : Ashlee Watkins & Andrew Small ═══ -->
-<div id="modal-ashlee" class="artiste-modal" onclick="if(event.target===this)closeModal('modal-ashlee')">
-  <div class="modal-inner">
-    <button class="modal-close" onclick="closeModal('modal-ashlee')" aria-label="Fermer">✕</button>
-    <div class="modal-poster">
-      <img src="img/ashlee-andrew.png" alt="Ashlee Watkins & Andrew Small">
-    </div>
-    <div class="modal-info">
-      <h2 class="modal-name">Ashlee Watkins &amp; Andrew Small</h2>
-      <p class="modal-genre">Bluegrass · Old-Time Country Music</p>
-      <span class="modal-origin">Floyd, Virginia · USA</span>
-      <p class="modal-bio">
-        Duo installé à Floyd, Virginie, au cœur des Blue Ridge Mountains. Ashlee Watkins (originaire d'Australie) et Andrew Small (multi-instrumentiste primé — fiddle, mandoline, banjo) portent ensemble une musique trad américaine d'une authenticité rare, profondément ancrée dans la tradition des Appalaches. Ils animent le Floyd Radio Show au Floyd Country Store et se sont produits au Carter Family Fold, à MerleFest et aux Barns at Wolf Trap.
-      </p>
-      <p class="modal-videos-label">Écoutez-les</p>
-      <div class="modal-videos-stack">
-        <div class="modal-video-item">
-          <div class="modal-video-responsive">
-            <iframe src="https://www.youtube.com/embed/RXf6kO5jRVU" title="Sweet Thing" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" loading="lazy" allowfullscreen></iframe>
-          </div>
-          <div class="modal-video-footer">
-            <span class="modal-video-title">Sweet Thing</span>
-            <span class="modal-video-tag">Ashlee Watkins &amp; Andrew Small</span>
-          </div>
-        </div>
-        <div class="modal-video-item">
-          <div class="modal-video-responsive">
-            <iframe src="https://www.youtube.com/embed/PB8N-h8r780" title="Weary Lonesome Blues" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" loading="lazy" allowfullscreen></iframe>
-          </div>
-          <div class="modal-video-footer">
-            <span class="modal-video-title">Weary Lonesome Blues</span>
-            <span class="modal-video-tag">Ashlee Watkins &amp; Andrew Small</span>
-          </div>
-        </div>
-        <div class="modal-video-item">
-          <div class="modal-video-responsive">
-            <iframe src="https://www.youtube.com/embed/I39q_4N6z18" title="Reuben's Train" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" loading="lazy" allowfullscreen></iframe>
-          </div>
-          <div class="modal-video-footer">
-            <span class="modal-video-title">Reuben's Train</span>
-            <span class="modal-video-tag">Ashlee Watkins &amp; Andrew Small</span>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-</div>
-
-<!-- ═══ MODAL : La Famille Ginger ═══ -->
-<div id="modal-ginger" class="artiste-modal" onclick="if(event.target===this)closeModal('modal-ginger')">
-  <div class="modal-inner">
-    <button class="modal-close" onclick="closeModal('modal-ginger')" aria-label="Fermer">✕</button>
-    <div class="modal-poster">
-      <img src="img/la-famille-ginger.png" alt="La Famille Ginger">
-    </div>
-    <div class="modal-info">
-      <h2 class="modal-name">La Famille Ginger</h2>
-      <p class="modal-genre">Bluegrass · Old-Time · Folk</p>
-      <span class="modal-origin">France</span>
-      <p class="modal-bio">
-        La Famille Ginger est une formation française qui mêle bluegrass, old-time et folk avec une énergie communicative et une authenticité rare. Leur musique puise aux sources des traditions américaines et britanniques pour les faire résonner au cœur de l'Europe.
-      </p>
-      <p class="modal-videos-label">Écoutez-les</p>
-      <div class="modal-videos-stack">
-        <div class="modal-video-item">
-          <div class="modal-video-responsive">
-            <iframe src="https://www.youtube.com/embed/Zi01y5f6hMk" title="La Famille Ginger" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" loading="lazy" allowfullscreen></iframe>
-          </div>
-          <div class="modal-video-footer">
-            <span class="modal-video-title">La Famille Ginger</span>
-            <span class="modal-video-tag">La Famille Ginger</span>
-          </div>
-        </div>
-        <div class="modal-video-item">
-          <div class="modal-video-responsive">
-            <iframe src="https://www.youtube.com/embed/hADtl8bTH8w" title="La Famille Ginger" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" loading="lazy" allowfullscreen></iframe>
-          </div>
-          <div class="modal-video-footer">
-            <span class="modal-video-title">La Famille Ginger</span>
-            <span class="modal-video-tag">La Famille Ginger</span>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-</div>
-
-<!-- ═══ MODAL : Powell · Landry · Lind ═══ -->
-<div id="modal-powell" class="artiste-modal" onclick="if(event.target===this)closeModal('modal-powell')">
-  <div class="modal-inner">
-    <button class="modal-close" onclick="closeModal('modal-powell')" aria-label="Fermer">✕</button>
-    <div class="modal-poster">
-      <img src="img/powell-landry-lind.png" alt="Dirk & Amélia Powell · Nadine Landry · Sammy Lind">
-    </div>
-    <div class="modal-info">
-      <h2 class="modal-name">Dirk &amp; Amélia Powell · Nadine Landry &amp; Sammy Lind</h2>
-      <p class="modal-genre">Old-Time · Cajun</p>
-      <span class="modal-origin">Louisiane · USA / Canada</span>
-      <p class="modal-bio">
-        Dirk et Amélia Powell forment un duo père-fille enraciné dans deux grandes traditions américaines : les bayous cajuns de Louisiane et les montagnes du Kentucky. Le grand-père d'Amélia, Dewey Balfa, était l'une des figures majeures de la musique cajun. Dirk, lui, a appris le banjo, le violon et la guitare auprès de son propre grand-père, J.C. Hay. Considéré depuis des décennies comme un « musicien parmi les musiciens », il a tourné avec Joan Baez, Eric Clapton, Loretta Lynn et Rhiannon Giddens. Amélia apporte une voix pleine d'émotion et un jeu de guitare énergique. Ensemble, ils interprètent l'héritage de leur famille avec confiance, humour et amour.
-        <br><br>
-        Nadine Landry et Sammy Lind naviguent entre la musique traditionnelle des Appalaches, les bals cajuns du sud-ouest de la Louisiane, et les chansons honky-tonk des années 1950. Ils vivent dans l'est du Québec et se produisent partout dans le monde, en duo ou avec leurs groupes Foghorn Stringband et Cajun Country Revival.
-        <br><br>
-        <strong style="color:#F7E600;">Pour FoixGrass 2026, ces deux duos exceptionnels se réunissent pour former un seul super-groupe — une rencontre inédite entre Louisiane, Kentucky et Québec, sur la scène de Ganac.</strong>
-      </p>
-      <p class="modal-videos-label">Écoutez-les</p>
-      <div class="modal-videos-stack">
-        <div class="modal-video-item">
-          <div class="modal-video-native">
-            <video controls preload="metadata">
-              <source src="video/powell-landry-lind.mp4" type="video/mp4">
-            </video>
-          </div>
-          <div class="modal-video-footer">
-            <span class="modal-video-title">Vidéo exclusive</span>
-            <span class="modal-video-tag">Powell · Landry · Lind</span>
-          </div>
-        </div>
-        <div class="modal-video-item">
-          <div class="modal-video-responsive">
-            <iframe src="https://www.youtube.com/embed/Lro2vxYMIJI" title="Dirk Powell" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" loading="lazy" allowfullscreen></iframe>
-          </div>
-          <div class="modal-video-footer">
-            <span class="modal-video-title">Dirk Powell</span>
-            <span class="modal-video-tag">Powell · Landry · Lind</span>
-          </div>
-        </div>
-        <div class="modal-video-item">
-          <div class="modal-video-responsive">
-            <iframe src="https://www.youtube.com/embed/8Mxe63RIPoo" title="Dirk Powell" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" loading="lazy" allowfullscreen></iframe>
-          </div>
-          <div class="modal-video-footer">
-            <span class="modal-video-title">Dirk Powell</span>
-            <span class="modal-video-tag">Powell · Landry · Lind</span>
-          </div>
-        </div>
-        <div class="modal-video-item">
-          <div class="modal-video-responsive">
-            <iframe src="https://www.youtube.com/embed/0_tbdZRdCL4" title="Dirk & Amélia Powell" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" loading="lazy" allowfullscreen></iframe>
-          </div>
-          <div class="modal-video-footer">
-            <span class="modal-video-title">Dirk &amp; Amélia Powell</span>
-            <span class="modal-video-tag">Powell · Landry · Lind</span>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-</div>
-
-<!-- ═══ MODAL : Baked Beans ═══ -->
-<div id="modal-baked-beans" class="artiste-modal" onclick="if(event.target===this)closeModal('modal-baked-beans')">
-  <div class="modal-inner">
-    <button class="modal-close" onclick="closeModal('modal-baked-beans')" aria-label="Fermer">✕</button>
-    <div class="modal-poster">
-      <img src="img/Baked%20Beans%20affiche.png" alt="Baked Beans">
-    </div>
-    <div class="modal-info">
-      <h2 class="modal-name">Baked Beans</h2>
-      <p class="modal-genre">Bluegrass · Roots</p>
-      <span class="modal-origin">Pays-Bas</span>
-      <p class="modal-bio">
-        Les Baked Beans viennent tout droit des Pays-Bas et joueront en duo banjo / guitare et voix avec leur énergie habituelle. Du bluegrass roots et énergique, qui fait bouger les pieds et sourire les oreilles — une formule simple et redoutablement efficace.
-      </p>
-      <p class="modal-videos-label">Écoutez-les</p>
-      <div class="modal-videos-stack">
-        <div class="modal-video-item">
-          <div class="modal-video-native">
-            <video controls preload="metadata">
-              <source src="video/Baked%20Beans-%20Leaving%20Home%20Vevey.mp4" type="video/mp4">
-            </video>
-          </div>
-          <div class="modal-video-footer">
-            <span class="modal-video-title">Leaving Home — Vevey</span>
-            <span class="modal-video-tag">Baked Beans</span>
-          </div>
-        </div>
-        <div class="modal-video-item">
-          <div class="modal-video-native">
-            <video controls preload="metadata">
-              <source src="video/Sand%20Mountain%20Blues%20-%20Baked%20Beans.mp4" type="video/mp4">
-            </video>
-          </div>
-          <div class="modal-video-footer">
-            <span class="modal-video-title">Sand Mountain Blues</span>
-            <span class="modal-video-tag">Baked Beans</span>
-          </div>
-        </div>
-        <div class="modal-video-item">
-          <div class="modal-video-native">
-            <video controls preload="metadata">
-              <source src="video/Your%20long%20journey%20-%20Baked%20Beans%20.mp4" type="video/mp4">
-            </video>
-          </div>
-          <div class="modal-video-footer">
-            <span class="modal-video-title">Your Long Journey</span>
-            <span class="modal-video-tag">Baked Beans</span>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-</div>
-
-<!-- ═══ MODAL : Rural Singers ═══ -->
-<div id="modal-rural-singers" class="artiste-modal" onclick="if(event.target===this)closeModal('modal-rural-singers')">
-  <div class="modal-inner">
-    <button class="modal-close" onclick="closeModal('modal-rural-singers')" aria-label="Fermer">✕</button>
-    <div class="modal-poster">
-      <img src="img/rural-singers.png" alt="Rural Singers">
-    </div>
-    <div class="modal-info">
-      <h2 class="modal-name">Rural Singers</h2>
-      <p class="modal-genre">Bluegrass</p>
-      <span class="modal-origin">Ariège, France</span>
-      <p class="modal-bio">
-        Groupe ariégeois avec guitare, mandoline, harmonica et contrebasse, les Rural Singers mettent l'ambiance partout où ils passent. Un set composé de classiques du bluegrass, des protest-songs folk du début du 20e siècle et des compositions originales. Une touche punk-rock s'ajoute au bluegrass traditionnel pour donner à l'ensemble une superbe énergie et une patte particulière à ce groupe.
-      </p>
-      <p class="modal-videos-label">Écoutez-les</p>
-      <div class="modal-videos-stack">
-        <div class="modal-video-item">
-          <div style="max-width:280px; margin:0 auto;">
-            <div style="position:relative; padding-bottom:177.78%; height:0; overflow:hidden;">
-              <iframe src="https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Freel%2F3851291618449627&show_text=false" style="position:absolute;top:0;left:0;width:100%;height:100%;border:none;" allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share" loading="lazy" allowfullscreen></iframe>
-            </div>
-          </div>
-          <div class="modal-video-footer">
-            <span class="modal-video-title">Rural Singers — Reel</span>
-            <span class="modal-video-tag">Rural Singers</span>
-          </div>
-        </div>
-        <div class="modal-video-item">
-          <div class="modal-video-responsive">
-            <iframe src="https://www.youtube.com/embed/R-xH1gvlFcY" title="Rural Singers" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" loading="lazy" allowfullscreen></iframe>
-          </div>
-          <div class="modal-video-footer">
-            <span class="modal-video-title">Rural Singers</span>
-            <span class="modal-video-tag">Rural Singers</span>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-</div>
-
-<!-- ═══ MODAL : Stella Might Come ═══ -->
-<div id="modal-stella" class="artiste-modal" onclick="if(event.target===this)closeModal('modal-stella')">
-  <div class="modal-inner">
-    <button class="modal-close" onclick="closeModal('modal-stella')" aria-label="Fermer">✕</button>
-    <div class="modal-poster">
-      <img src="img/stella-might-come.png" alt="Stella Might Come">
-    </div>
-    <div class="modal-info">
-      <h2 class="modal-name">Stella Might Come</h2>
-      <p class="modal-genre">Bluegrass · Folk</p>
-      <span class="modal-origin">Bretagne, France</span>
-      <p class="modal-bio">
-        Stella Might Come est un trio de cordes et de voix aux couleurs bluegrass et aux racines folk. La rencontre de trois musicien-nes venu-es d'univers différents lui donnent un son intimiste et groovy, un air souvent joyeux, parfois mélancolique, toujours chaleureux. Ensemble ils revisitent les chansons de Gillian Welch, Alison Krauss, Tim O'Brien et tant d'autres…<br><br>
-        Avec Danielle Titley et François Verguet au chant, à la guitare et au banjo, et Suzanne Fischer au chant et au violoncelle.
-      </p>
-    </div>
-  </div>
-</div>
-
-<!-- ═══ MODAL : Tin Pot ═══ -->
-<div id="modal-tin-pot" class="artiste-modal" onclick="if(event.target===this)closeModal('modal-tin-pot')">
-  <div class="modal-inner">
-    <button class="modal-close" onclick="closeModal('modal-tin-pot')" aria-label="Fermer">✕</button>
-    <div class="modal-poster">
-      <img src="img/tin-pot.png" alt="Tin Pot">
-    </div>
-    <div class="modal-info">
-      <h2 class="modal-name">Tin Pot</h2>
-      <p class="modal-genre">Old-Time · Early Bluegrass</p>
-      <span class="modal-origin">France</span>
-      <p class="modal-bio">
-        Tin Pot est un duo guitare, fiddle, mandoline, banjo de old-time et early bluegrass, composé de Léo Divary (Pig Society, Karambolage) et Paul Rozière (FUM, Toux Grass Unit). Fiddle tunes et chansons avec harmonies vocales !
-      </p>
-      <p class="modal-videos-label">Écoutez-les</p>
-      <div class="modal-videos-stack">
-        <div class="modal-video-item">
-          <div class="modal-video-responsive">
-            <iframe src="https://www.youtube.com/embed/7sX_Tf2LBUw" title="Tin Pot" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" loading="lazy" allowfullscreen></iframe>
-          </div>
-          <div class="modal-video-footer">
-            <span class="modal-video-title">Tin Pot</span>
-            <span class="modal-video-tag">Tin Pot</span>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-</div>
-
-<!-- ═══ MODAL : Bluegrass Fire ═══ -->
-<div id="modal-bluegrass-fire" class="artiste-modal" onclick="if(event.target===this)closeModal('modal-bluegrass-fire')">
-  <div class="modal-inner">
-    <button class="modal-close" onclick="closeModal('modal-bluegrass-fire')" aria-label="Fermer">✕</button>
-    <div class="modal-poster">
-      <img src="img/bluegrass-fire.png" alt="Bluegrass Fire">
-    </div>
-    <div class="modal-info">
-      <h2 class="modal-name">Bluegrass Fire</h2>
-      <p class="modal-genre">Bluegrass · Fiddle Tunes</p>
-      <span class="modal-origin">Sud-Ouest, France</span>
-      <p class="modal-bio">
-        Bluegrass Fire est un duo formé de Guillaume Blanc &amp; Damien Mélich. Damien est un guitariste bluegrass de la scène du sud-ouest français, membre notamment de Lazy Grass, <a href="https://www.instagram.com/jurassicgrass.band" target="_blank" rel="noopener" style="color:#F7E600;">Jurassic Grass Band</a> et Two Dollar Bill - Bluegrass. Guillaume Blanc est un violoniste virtuose aveyronnais récemment converti au bluegrass. Les deux ensemble font des étincelles avec ce tout nouveau duo.<br><br>
-        Avec la sortie récente de l'album « French Bluegrass Vol. 1 », des fiddle tunes de bluegrass composés par Damien Mélich, le set sera ponctué de guests et vous pourrez entendre ces fameux fiddle tunes du sud-ouest !
-      </p>
-      <p class="modal-videos-label">Écoutez-les</p>
-      <div class="modal-videos-stack">
-        <div class="modal-video-item">
-          <div class="modal-video-responsive">
-            <iframe src="https://www.youtube.com/embed/3zV6TZA0vJk" title="Bluegrass Fire" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" loading="lazy" allowfullscreen></iframe>
-          </div>
-          <div class="modal-video-footer">
-            <span class="modal-video-title">French Bluegrass Vol. 1</span>
-            <span class="modal-video-tag">Bluegrass Fire</span>
-          </div>
-        </div>
-        <div class="modal-video-item">
-          <div class="modal-video-responsive">
-            <iframe src="https://www.youtube.com/embed/J64MVtLs7yg" title="Bluegrass Fire" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" loading="lazy" allowfullscreen></iframe>
-          </div>
-          <div class="modal-video-footer">
-            <span class="modal-video-title">Bluegrass Fire</span>
-            <span class="modal-video-tag">Bluegrass Fire</span>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-</div>
-
-<!-- ═══ MODAL : Sweet Potato Vine ═══ -->
-<div id="modal-sweet-potato" class="artiste-modal" onclick="if(event.target===this)closeModal('modal-sweet-potato')">
-  <div class="modal-inner">
-    <button class="modal-close" onclick="closeModal('modal-sweet-potato')" aria-label="Fermer">✕</button>
-    <div class="modal-poster">
-      <img src="img/sweet-potato-vine.png" alt="Sweet Potato Vine">
-    </div>
-    <div class="modal-info">
-      <h2 class="modal-name">Sweet Potato Vine</h2>
-      <p class="modal-genre">Bluegrass · Folk · Old-Time</p>
-      <span class="modal-origin">France</span>
-      <p class="modal-bio">
-        Sweet Potato Vine est un groupe festif et coloré qui s'inspire des racines profondes de la musique Folk Américaine &amp; Old Time tout en ajoutant une touche supplémentaire de fraîcheur et de fun, incluant guitare, banjo, contrebasse, violon et voix en harmonies.<br><br>
-        <span style="color:rgba(247,230,0,0.8);">Lineup :</span> Noémie Charmetant (contrebasse · Lyon), Jake Braunecker (guitare/banjo), Léa Desplat (guitare &amp; chant), Maël Mesurolle (violon).
-      </p>
-      <p class="modal-videos-label">Écoutez-les</p>
-      <div class="modal-videos-stack">
-        <div class="modal-video-item">
-          <div class="modal-video-responsive">
-            <iframe src="https://www.youtube.com/embed/CB2jTsuVa4k" title="Sweet Potato Vine" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" loading="lazy" allowfullscreen></iframe>
-          </div>
-          <div class="modal-video-footer">
-            <span class="modal-video-title">Sweet Potato Vine</span>
-            <span class="modal-video-tag">Sweet Potato Vine</span>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-</div>
-
-<!-- ═══ MODAL : Doblo Mountain Boys ═══ -->
-<div id="modal-doblo" class="artiste-modal" onclick="if(event.target===this)closeModal('modal-doblo')">
-  <div class="modal-inner">
-    <button class="modal-close" onclick="closeModal('modal-doblo')" aria-label="Fermer">✕</button>
-    <div class="modal-poster">
-      <img src="img/doblo-mountain-boys.png" alt="Doblo Mountain Boys">
-    </div>
-    <div class="modal-info">
-      <h2 class="modal-name">Doblo Mountain Boys</h2>
-      <p class="modal-genre">Bluegrass · Old-Time</p>
-      <span class="modal-origin">Rennes, France</span>
-      <p class="modal-bio">
-        Originaire de Rennes et composé de Félix Masson (mandoline, flûtes, chant), Michael Babaz (banjo) et Olivier Genel (guitare), ce groupe joyeux et soudé pratique une musique acoustique d'origine américaine, aux influences irlandaises.<br><br>
-        Les trois membres se rencontrent en se croisant entre la Bretagne et la région parisienne et jouent ensemble de manière informelle depuis maintenant presque une décennie. Mais c'est en 2018 que le trio décide de se rassembler sous un nom de groupe et d'explorer les voies du Bluegrass, ce qu'ils appellent leur « Quête de l'Ultime Vitesse », allant chercher la tradition chez les anciens de cette musique comme chez les instrumentistes de leur âge (et internet). Après quelques années de travail acharné en colocation, de jams en tournées, de rencontres en collaborations, les membres se trouvent à jouer dans d'autres formations similaires mais conservent avec ce groupe une alchimie et une complicité exceptionnelles.
-      </p>
-      <p class="modal-videos-label">Écoutez-les</p>
-      <div class="modal-videos-stack">
-        <div class="modal-video-item">
-          <div class="modal-video-responsive">
-            <iframe src="https://www.youtube.com/embed/fGHP5zZpTtM" title="Doblo Mountain Boys — cover Dirk Powell" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" loading="lazy" allowfullscreen></iframe>
-          </div>
-          <div class="modal-video-footer">
-            <span class="modal-video-title">Cover Dirk Powell</span>
-            <span class="modal-video-tag">Doblo Mountain Boys</span>
-          </div>
-        </div>
-        <div class="modal-video-item">
-          <div class="modal-video-responsive">
-            <iframe src="https://www.youtube.com/embed/LX6YC3-T7as" title="Doblo Mountain Boys" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" loading="lazy" allowfullscreen></iframe>
-          </div>
-          <div class="modal-video-footer">
-            <span class="modal-video-title">Doblo Mountain Boys</span>
-            <span class="modal-video-tag">Doblo Mountain Boys</span>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-</div>
-
-<!-- ═══ MODAL : Dublin Country Club ═══ -->
-<div id="modal-dcc" class="artiste-modal" onclick="if(event.target===this)closeModal('modal-dcc')">
-  <div class="modal-inner">
-    <button class="modal-close" onclick="closeModal('modal-dcc')" aria-label="Fermer">✕</button>
-    <div class="modal-poster">
-      <img src="img/dublin-country-club.png" alt="Dublin Country Club">
-    </div>
-    <div class="modal-info">
-      <h2 class="modal-name">Dublin Country Club</h2>
-      <p class="modal-genre">Country · Honky Tonk</p>
-      <span class="modal-origin">Dublin, Irlande</span>
-      <p class="modal-bio">
-        Né dans l'arrière-pays sauvage et indompté de Dublin, coincé entre une ruelle sombre et votre friterie préférée, le Dublin Country Club (DCC) a vu le jour par hasard : des amis ont formé un groupe par inadvertance, alors qu'ils tentaient tant bien que mal de commander des pintes après la fermeture. Ce qui a commencé par quelques sessions endiablées s'est rapidement transformé en un rodéo musical alimenté par des cris de « yee-haw ».<br><br>
-        Avec une lineup tournant de musiciens marginaux, de souriants et, parfois, de virtuoses du washboard et du triangle, le DCC mélange des sons du monde entier avec une touche country et un clin d'œil.<br><br>
-        Leur quartier général est l'Arthur's Pub sur Thomas Street, où chaque mardi est un « Honky Tonk Tuesday ». le DCC est lié à ce rassemblement hebdomadaire bruyant, rempli de riffs endiablés, d'harmonies qui frappent comme un shot de whisky, et de rythmes de train suffisants pour faire avancer une véritable locomotive. Qu'ils fassent fondre les cœurs, cassent des cordes ou volent accidentellement du bétail, le DCC est là pour une seule chose : faire hurler le « yee-haw » et maintenir le chaos country dangereusement vivant.
-      </p>
-      <p style="font-family:'Bebas Neue',sans-serif; font-size:0.85rem; letter-spacing:0.14em; color:rgba(247,230,0,0.45); text-transform:uppercase; margin:0 0 16px; border-top:1px solid rgba(247,230,0,0.12); padding-top:16px;">In English</p>
-      <p class="modal-bio" style="color:rgba(255,255,255,0.45); font-size:0.85rem; margin-bottom:32px;">
-        Born in the wild, untamed outback of Dublin, squeezed between the dodgy laneway and your favourite greasy chipper, Dublin Country Club (DCC) stumbled into existence when a group of friends accidentally formed a band while fumbling to order pints after last call. What began as a few rowdy seisiúns quickly spiralled into a yee-haw-fuelled musical rodeo.<br><br>
-        With a rotating cast of misfit pickers, grinners, and occasional washboard and triangle virtuosos, DCC wrangles together global sounds with a country kick and a wink.<br><br>
-        Their spiritual headquarters, Arthur's Pub on Thomas Street, where each Tuesday is a Honky Tonk Tuesday, the DCC are bound to a ritualistic raucous hoedown packed with blistering licks, harmonies that hit like a whiskey shot, and enough train rhythms to summon an actual locomotive. Whether they're melting hearts, breaking strings, or accidentally stealing livestock, DCC is here for one thing: to yee your haw and keep the country chaos dangerously alive.
-      </p>
-      <p class="modal-videos-label">Écoutez-les</p>
-      <div class="modal-videos-stack">
-        <div class="modal-video-item">
-          <div class="modal-video-responsive">
-            <iframe src="https://www.youtube.com/embed/8lls7bf66E8" title="Dublin Country Club" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" loading="lazy" allowfullscreen></iframe>
-          </div>
-          <div class="modal-video-footer">
-            <span class="modal-video-title">Dublin Country Club</span>
-            <span class="modal-video-tag">Dublin Country Club</span>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-</div>
-
-<!-- ═══ MODAL : Dear A. ═══ -->
-<div id="modal-dear-a" class="artiste-modal" onclick="if(event.target===this)closeModal('modal-dear-a')">
-  <div class="modal-inner">
-    <button class="modal-close" onclick="closeModal('modal-dear-a')" aria-label="Fermer">✕</button>
-    <div class="modal-poster">
-      <img src="img/dear-a.png" alt="Dear A.">
-    </div>
-    <div class="modal-info">
-      <h2 class="modal-name">Dear A.</h2>
-      <p class="modal-genre">Country · Bluegrass</p>
-      <span class="modal-origin">France</span>
-      <p class="modal-bio">
-        Dear A. explore un répertoire nord-américain qui invite au voyage à travers les époques. Des ballades old-time à la country music, sans oublier le bluegrass, le duo interprète ces musiques dans leur forme la plus authentique : deux voix, deux guitares, et une alchimie sincère. Les timbres s'entrelacent, alternant douceur et énergie, comme une caresse portée par les harmonies délicates d'Adèle et Arthur.
-      </p>
-      <p class="modal-videos-label">Écoutez-les</p>
-      <div class="modal-videos-stack">
-        <div class="modal-video-item">
-          <div class="modal-video-responsive">
-            <iframe src="https://www.youtube.com/embed/wAlA9vO9rq0" title="Dear A." allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" loading="lazy" allowfullscreen></iframe>
-          </div>
-          <div class="modal-video-footer">
-            <span class="modal-video-title">Dear A.</span>
-            <span class="modal-video-tag">Dear A.</span>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-</div>
-
-<script>
-// Ajoute enablejsapi=1 à tous les iframes YouTube au chargement
-// (nécessaire pour pouvoir envoyer des commandes via postMessage)
-document.addEventListener('DOMContentLoaded', function() {
-  document.querySelectorAll('iframe[src*="youtube.com/embed"]').forEach(function(f) {
-    if (f.src.indexOf('enablejsapi') === -1) {
-      f.dataset.src = f.src + (f.src.indexOf('?') === -1 ? '?' : '&') + 'enablejsapi=1';
-      f.src = f.dataset.src;
-    } else {
-      f.dataset.src = f.src;
-    }
-  });
-});
-
-function openModal(id) {
-  var m = document.getElementById(id);
-  if (!m) return;
-  // Restaure les iframes coupées à la fermeture précédente
-  m.querySelectorAll('iframe[data-src]').forEach(function(f) {
-    f.src = f.dataset.src;
-  });
-  m.classList.add('open');
-  document.body.style.overflow = 'hidden';
-}
-
-function closeModal(id) {
-  var m = document.getElementById(id);
-  if (!m) return;
-
-  // 1) Stoppe les médias EN PREMIER, pendant que le modal est encore visible
-  m.querySelectorAll('iframe').forEach(function(f) {
-    var src = f.src;
-    // Envoie la commande pause à YouTube via postMessage (fonctionne avec enablejsapi=1)
-    try {
-      f.contentWindow.postMessage(
-        JSON.stringify({ event: 'command', func: 'pauseVideo', args: [] }), '*'
-      );
-    } catch(e) {}
-    // Sauvegarde le src réel (pas about:blank ni URL courante)
-    if (src && src !== 'about:blank' && src !== window.location.href) {
-      f.dataset.src = src;
-    }
-    // Décharge l'iframe pour couper définitivement le flux
-    f.src = 'about:blank';
-  });
-
-  m.querySelectorAll('video').forEach(function(v) { v.pause(); v.currentTime = 0; });
-
-  // 2) Masque le modal ensuite
-  m.classList.remove('open');
-  document.body.style.overflow = '';
-}
-
-document.addEventListener('keydown', function(e) {
-  if (e.key === 'Escape') {
-    document.querySelectorAll('.artiste-modal.open').forEach(function(m) { closeModal(m.id); });
-  }
-});
-document.querySelectorAll('.artiste-card').forEach(function(c) {
-  c.addEventListener('keydown', function(e) { if (e.key === 'Enter' || e.key === ' ') c.click(); });
-});
-</script>
-
-<!-- ═══════════════════════════
-     MASTERCLASSES
-═══════════════════════════ -->
-<section id="masterclasses" style="scroll-margin-top: 64px;">
+<!-- ═══════════════════════════════════════════════════
+     ACCUEIL — Saison 2026-2027
+     Bal Foix Grass du 11 décembre 2026 · Édition 2027 · Don · Archives 2026
+═══════════════════════════════════════════════════ -->
 <style>
-#masterclasses {
+/* ═══════════════════════════════════
+   HERO — BAL DU 11 DÉCEMBRE
+═══════════════════════════════════ */
+#bal {
   background: #F7E600;
-  color: #1A1A1A;
+  background-image: url('img/fond-flamme.jpeg');
+  background-size: cover;
+  background-position: center top;
+  position: relative;
+  overflow: hidden;
+  padding: 96px 24px 64px;
   border-bottom: 4px solid #1A1A1A;
-  overflow: hidden;
 }
-
-/* ── Bandeau photo décoratif ── */
-.mc-banner {
-  position: relative;
-  height: 220px;
-  background: url('img/jam.jpg') center 40% / cover no-repeat;
-  border-bottom: 3px solid #1A1A1A;
+#bal::before {
+  content: ''; position: absolute; inset: 0;
+  background: rgba(247, 230, 0, 0.84); z-index: 0;
 }
-.mc-banner-overlay {
-  position: absolute; inset: 0;
-  background: rgba(26,26,26,0.62);
-  display: flex; flex-direction: column;
-  align-items: center; justify-content: center;
-  gap: 6px;
+#bal > * { position: relative; z-index: 1; }
+.bal-grid {
+  max-width: 1120px; margin: 0 auto;
+  display: grid; grid-template-columns: 1.15fr 0.85fr;
+  gap: 48px; align-items: center;
 }
-.mc-banner .fg-section-sub  { color: rgba(247,230,0,0.7); margin: 0; }
-.mc-banner .fg-section-title { color: #F7E600; margin: 0; }
-
-/* ── Corps jaune ── */
-.mc-body {
-  padding: 56px 24px 64px;
-  max-width: 1060px;
-  margin: 0 auto;
-}
-
-/* ── Prix / intro ── */
-.mc-intro-bar {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 20px;
-  flex-wrap: wrap;
-  margin-bottom: 48px;
-}
-.mc-price-badge {
-  background: #E82000;
-  color: #fff;
+.bal-kicker {
+  display: inline-block;
+  background: #E82000; color: #fff;
   font-family: 'Bebas Neue', sans-serif;
-  font-size: 1.6rem;
-  letter-spacing: 0.12em;
-  padding: 8px 28px;
-  border: 3px solid #1A1A1A;
-  line-height: 1;
-}
-.mc-intro-text {
-  font-family: 'Inter', sans-serif;
-  font-size: 0.98rem;
-  font-weight: 700;
-  letter-spacing: 0.04em;
-  color: #1A1A1A;
-}
-
-/* ── Grille des masterclasses ── */
-.mc-grid {
-  display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  gap: 12px;
-  margin-bottom: 40px;
-}
-@media (max-width: 900px) { .mc-grid { grid-template-columns: repeat(2, 1fr); } }
-@media (max-width: 480px) { .mc-grid { grid-template-columns: 1fr; max-width: 320px; margin-left:auto; margin-right:auto; } }
-
-/* ── Carte masterclass ── */
-.mc-card {
-  background: #1A1A1A;
+  font-size: 1.05rem; letter-spacing: 0.2em;
+  padding: 6px 16px; margin: 0 0 16px;
   border: 2px solid #1A1A1A;
-  display: flex;
-  flex-direction: column;
-  transition: transform 0.18s, box-shadow 0.18s;
+  transform: rotate(-1.5deg);
 }
-.mc-card:hover {
-  transform: translateY(-4px);
-  box-shadow: 6px 6px 0 #E82000;
+.bal-title {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: clamp(3.4rem, 10vw, 7.2rem);
+  letter-spacing: 0.05em; line-height: 0.88;
+  color: #E82000; margin: 0 0 18px;
+  text-shadow: 3px 3px 0 rgba(26,26,26,0.12);
 }
-
-/* Photo vignette carrée */
-.mc-card-photo {
-  width: 100%;
-  aspect-ratio: 1 / 1;
-  overflow: hidden;
-  line-height: 0;
-  border-bottom: 3px solid #F7E600;
+.bal-when {
+  display: flex; flex-wrap: wrap; align-items: stretch;
+  gap: 8px; margin: 0 0 14px;
 }
-.mc-card-photo img {
-  width: 100%; height: 100%;
-  object-fit: cover;
-  object-position: top center;
+.bal-when span { border: 3px solid #1A1A1A; box-shadow: 4px 4px 0 #1A1A1A; }
+.bal-when-day {
+  background: #1E3FA8; color: #fff;
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: clamp(1.6rem, 4.6vw, 2.6rem);
+  letter-spacing: 0.06em; line-height: 1;
+  padding: 12px 18px;
+}
+.bal-when-hour {
+  background: #1A1A1A; color: #F7E600;
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: clamp(1.6rem, 4.6vw, 2.6rem);
+  letter-spacing: 0.06em; line-height: 1;
+  padding: 12px 18px;
+}
+.bal-lieu {
+  font-family: 'Inter', sans-serif;
+  font-size: clamp(0.95rem, 2.4vw, 1.12rem);
+  font-weight: 900; letter-spacing: 0.14em;
+  text-transform: uppercase; color: #1A1A1A;
+  margin: 0 0 26px;
+}
+.bal-lineup { list-style: none; margin: 0 0 22px; padding: 0; display: grid; gap: 10px; }
+.bal-lineup li {
+  background: #fff;
+  border: 3px solid #1A1A1A;
+  box-shadow: 4px 4px 0 #1A1A1A;
+  padding: 12px 16px;
+  margin: 0;
+}
+.bal-lineup .bl-tag {
   display: block;
-  margin: 0 !important;
-  transition: transform 0.4s ease;
-}
-.mc-card:hover .mc-card-photo img { transform: scale(1.05); }
-
-/* Vignette placeholder (en attendant la photo de l'artiste) */
-.mc-card-photo.is-placeholder {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  background: #F7E600;
-  line-height: 1;
-}
-.mc-card-photo.is-placeholder span {
-  font-size: 3.4rem;
-  filter: saturate(0.9);
-}
-
-/* Infos texte */
-.mc-card-body {
-  padding: 14px 14px 16px;
-  flex: 1;
-  display: flex;
-  flex-direction: column;
-  gap: 4px;
-}
-.mc-card-instrument {
   font-family: 'Bebas Neue', sans-serif;
-  font-size: 1.05rem;
-  letter-spacing: 0.1em;
-  color: #E82000;
-  line-height: 1.2;
-  margin: 0;
-}
-.mc-card-with {
-  font-family: 'Inter', sans-serif;
-  font-size: 0.7rem;
-  font-weight: 700;
-  letter-spacing: 0.16em;
-  text-transform: uppercase;
-  color: rgba(247,230,0,0.5);
-  margin: 0;
-}
-.mc-card-artist {
-  font-family: 'Bebas Neue', sans-serif;
-  font-size: 1.25rem;
-  letter-spacing: 0.06em;
-  color: #F7E600;
+  font-size: 0.95rem; letter-spacing: 0.18em; color: #E82000;
   line-height: 1.1;
-  margin: 0;
 }
-.mc-card-funfact {
+.bal-lineup .bl-name {
+  display: block;
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: clamp(1.45rem, 3.6vw, 2rem);
+  letter-spacing: 0.05em; color: #1A1A1A; line-height: 1.05;
+}
+.bal-lineup .bl-sub {
+  display: block;
   font-family: 'Inter', sans-serif;
-  font-size: 0.72rem;
-  line-height: 1.55;
-  color: rgba(255,255,255,0.45);
-  font-style: italic;
-  margin: 6px 0 0;
-  padding-top: 8px;
-  border-top: 1px solid rgba(247,230,0,0.12);
+  font-size: 0.88rem; font-weight: 700; color: #1E3FA8;
+  margin-top: 2px;
 }
-.mc-card-funfact::before { content: '★  '; color: #F7E600; font-style: normal; }
-
-/* Horaire de la masterclass */
-.mc-card-when {
-  align-self: flex-start;
-  margin-top: 8px;
+.bal-price {
   font-family: 'Bebas Neue', sans-serif;
-  font-size: 0.92rem;
-  letter-spacing: 0.08em;
-  color: #1A1A1A;
-  background: #F7E600;
-  padding: 3px 10px;
-  line-height: 1.15;
-}
-.mc-card-when::before { content: '🗓 '; }
-
-/* ── Bandeau déco bas (instrument.jpg) ── */
-.mc-deco-bottom {
-  position: relative;
-  height: 120px;
-  background: url('img/instrument.jpg') center 55% / cover no-repeat;
-  border-top: 3px solid #1A1A1A;
-  margin-top: 0;
-}
-.mc-deco-bottom::after {
-  content: '';
-  position: absolute; inset: 0;
-  background: rgba(247,230,0,0.45);
-}
-
-/* ── Encadré "à venir" ── */
-.mc-coming {
-  text-align: center;
-  border: 3px dashed rgba(26,26,26,0.3);
-  padding: 28px 24px;
-  background: rgba(255,255,255,0.35);
-  margin-bottom: 0;
-}
-.mc-coming-title {
-  font-family: 'Bebas Neue', sans-serif;
-  font-size: 1.4rem;
-  letter-spacing: 0.12em;
-  color: #1A1A1A;
+  font-size: clamp(1.3rem, 3.4vw, 1.7rem);
+  letter-spacing: 0.08em; color: #1A1A1A;
   margin: 0 0 8px;
 }
-.mc-coming p {
+.bal-price strong { color: #E82000; font-weight: 400; }
+.bal-plus {
   font-family: 'Inter', sans-serif;
-  font-size: 0.92rem;
-  color: rgba(26,26,26,0.75);
-  margin: 0 0 4px;
-  line-height: 1.65;
+  font-size: 0.95rem; font-weight: 700; color: #1A1A1A;
+  margin: 0 0 26px;
 }
-.mc-coming p:last-child { margin: 0; color: rgba(26,26,26,0.5); font-size:0.8rem; }
-</style>
+.bal-plus a { color: #1E3FA8; text-decoration: underline; text-underline-offset: 3px; }
+.bal-plus a:hover { color: #E82000; }
+.bal-ctas { display: flex; gap: 14px; flex-wrap: wrap; }
+.bal-poster { text-align: center; }
+.bal-poster img {
+  width: 100%; max-width: 440px; height: auto;
+  border: 4px solid #1A1A1A;
+  box-shadow: 8px 8px 0 #1A1A1A;
+  transform: rotate(1.5deg);
+  margin: 0 auto !important;
+  display: block;
+}
+@media (max-width: 860px) {
+  #bal { padding: 84px 18px 52px; }
+  .bal-grid { grid-template-columns: 1fr; gap: 36px; }
+  .bal-poster img { max-width: 360px; }
+}
 
-  <!-- Bandeau décoratif haut -->
-  <div class="mc-banner">
-    <div class="mc-banner-overlay">
-      <p class="fg-section-sub">Apprenez avec les meilleurs</p>
-      <h2 class="fg-section-title">Masterclasses</h2>
-    </div>
-  </div>
-
-  <!-- Corps jaune -->
-  <div class="mc-body">
-
-    <!-- Prix + intro -->
-    <div class="mc-intro-bar">
-      <span class="mc-price-badge">20 € / masterclass</span>
-      <span class="mc-intro-text">Animés par les artistes invités</span>
-    </div>
-
-    <!-- Grille des 4 masterclasses -->
-    <div class="mc-grid">
-
-      <div class="mc-card">
-        <div class="mc-card-photo">
-          <img src="img/mc-dirk-powell.jpg" alt="Dirk Powell" loading="lazy">
-        </div>
-        <div class="mc-card-body">
-          <p class="mc-card-instrument">Accordéon Cajun</p>
-          <p class="mc-card-with">avec</p>
-          <p class="mc-card-artist">Dirk Powell</p>
-          <span class="mc-card-when">Samedi · 10h30</span>
-        </div>
-      </div>
-
-      <div class="mc-card">
-        <div class="mc-card-photo">
-          <img src="img/mc-amelia-powell.png" alt="Amélia Powell" loading="lazy">
-        </div>
-        <div class="mc-card-body">
-          <p class="mc-card-instrument">Guitare Old-Time &amp; Cajun</p>
-          <p class="mc-card-with">avec</p>
-          <p class="mc-card-artist">Amélia Powell</p>
-          <span class="mc-card-when">Samedi · 10h30</span>
-        </div>
-      </div>
-
-      <div class="mc-card">
-        <div class="mc-card-photo">
-          <img src="img/mc-sammy-lind.jpg" alt="Sammy Lind" loading="lazy">
-        </div>
-        <div class="mc-card-body">
-          <p class="mc-card-instrument">Fiddle Old-Time</p>
-          <p class="mc-card-with">avec</p>
-          <p class="mc-card-artist">Sammy Lind</p>
-          <span class="mc-card-when">Samedi · 10h30</span>
-        </div>
-      </div>
-
-      <div class="mc-card">
-        <div class="mc-card-photo">
-          <img src="img/mc-nadine-landry.jpg" alt="Nadine Landry" loading="lazy">
-        </div>
-        <div class="mc-card-body">
-          <p class="mc-card-instrument">Contrebasse</p>
-          <p class="mc-card-with">avec</p>
-          <p class="mc-card-artist">Nadine Landry</p>
-          <span class="mc-card-when">Samedi · 10h30</span>
-          <p class="mc-card-funfact">C'est elle qui a donné son nom au fameux micro « Nadine » de Ear Trumpet Labs.</p>
-        </div>
-      </div>
-
-      <div class="mc-card">
-        <div class="mc-card-photo">
-          <img src="img/mc-andrew-small-mandoline.webp" alt="Andrew Small — mandoline" loading="lazy">
-        </div>
-        <div class="mc-card-body">
-          <p class="mc-card-instrument">Mandoline</p>
-          <p class="mc-card-with">avec</p>
-          <p class="mc-card-artist">Andrew Small</p>
-          <span class="mc-card-when">Vendredi · 10h30</span>
-        </div>
-      </div>
-
-      <div class="mc-card">
-        <div class="mc-card-photo">
-          <img src="img/mc-ashlee-banjo.jpg" alt="Ashlee Watkins — banjo old-time" loading="lazy">
-        </div>
-        <div class="mc-card-body">
-          <p class="mc-card-instrument">Banjo Old-Time</p>
-          <p class="mc-card-with">avec</p>
-          <p class="mc-card-artist">Ashlee Watkins</p>
-          <span class="mc-card-when">Vendredi · 10h30</span>
-        </div>
-      </div>
-
-      <div class="mc-card">
-        <div class="mc-card-photo">
-          <img src="img/mc-rens-buijtels.jpg" alt="Rens Buijtels — banjo bluegrass" loading="lazy">
-        </div>
-        <div class="mc-card-body">
-          <p class="mc-card-instrument">Banjo Bluegrass</p>
-          <p class="mc-card-with">avec</p>
-          <p class="mc-card-artist">Rens Buijtels</p>
-          <span class="mc-card-when">Samedi · 10h30</span>
-        </div>
-      </div>
-
-      <div class="mc-card">
-        <div class="mc-card-photo">
-          <img src="img/mc-harmonies-watkins-small.jpg" alt="Harmonies vocales en duo — Watkins & Small" loading="lazy">
-        </div>
-        <div class="mc-card-body">
-          <p class="mc-card-instrument">Harmonies vocales en duo</p>
-          <p class="mc-card-with">avec</p>
-          <p class="mc-card-artist">Watkins &amp; Small</p>
-          <span class="mc-card-when">Vendredi · 13h30</span>
-        </div>
-      </div>
-
-      <div class="mc-card">
-        <div class="mc-card-photo">
-          <img src="img/mc-virginia-oldtime.jpg" alt="Style & répertoire old-time de Virginie du Sud-Ouest" loading="lazy">
-        </div>
-        <div class="mc-card-body">
-          <p class="mc-card-instrument">Style &amp; répertoire old-time — Virginie du Sud-Ouest</p>
-          <p class="mc-card-with">avec</p>
-          <p class="mc-card-artist">Watkins &amp; Small</p>
-          <span class="mc-card-when">Dimanche · 10h30</span>
-          <p class="mc-card-funfact">Atelier d'1h ouvert à tous les instruments de string band — <strong style="color:#F7E600; font-style:normal;">gratuit</strong>.</p>
-        </div>
-      </div>
-
-      <div class="mc-card">
-        <div class="mc-card-photo">
-          <img src="img/mc-zoe-basha.jpg" alt="Zoe Basha — chant" loading="lazy">
-        </div>
-        <div class="mc-card-body">
-          <p class="mc-card-instrument">Chant</p>
-          <p class="mc-card-with">avec</p>
-          <p class="mc-card-artist">Zoe Basha</p>
-          <span class="mc-card-when">Samedi · 13h30</span>
-        </div>
-      </div>
-
-      <div class="mc-card">
-        <div class="mc-card-photo">
-          <img src="img/mc-lily-sheehann.jpg" alt="Lily Sheehann — guitare bluegrass flatpick" loading="lazy">
-        </div>
-        <div class="mc-card-body">
-          <p class="mc-card-instrument">Guitare bluegrass (flatpick)</p>
-          <p class="mc-card-with">avec</p>
-          <p class="mc-card-artist">Lily Sheehann</p>
-          <span class="mc-card-when">Samedi · 13h30</span>
-        </div>
-      </div>
-
-    </div><!-- /mc-grid -->
-
-    <!-- Renvoi billetterie -->
-    <div class="mc-coming">
-      <p class="mc-coming-title">🎟 Réservez votre masterclass</p>
-      <p>20 € par masterclass · places limitées. Réservation en ligne, paiement sécurisé via HelloAsso.</p>
-      <a href="#billetterie-masterclasses" class="fg-btn fg-btn-primary" style="margin-top:16px;">🎟 Réserver une masterclass</a>
-    </div>
-
-  </div><!-- /mc-body -->
-
-  <!-- Bandeau décoratif bas -->
-  <div class="mc-deco-bottom"></div>
-
-</section>
-
-<!-- ═══════════════════════════
-     PROGRAMME
-═══════════════════════════ -->
-<section id="programme" style="scroll-margin-top: 64px;">
-<style>
-#programme {
-  background: #1A1A1A;
-  color: #fff;
+/* ═══════════════════════════════════
+   LA SOIRÉE (fond noir)
+═══════════════════════════════════ */
+#soiree {
+  background: #1A1A1A; color: #fff;
   padding: 70px 24px 80px;
   border-bottom: 4px solid #F7E600;
 }
-.prog-inner { max-width: 1180px; margin: 0 auto; }
-.prog-header { text-align: center; margin-bottom: 14px; }
-.prog-header .fg-section-title { color: #F7E600; }
-.prog-header .fg-section-sub { color: rgba(247,230,0,0.6); }
-.prog-note {
-  text-align: center;
-  font-family: 'Inter', sans-serif;
-  font-size: 0.82rem;
-  letter-spacing: 0.04em;
-  color: rgba(255,255,255,0.5);
-  max-width: 640px;
-  margin: 0 auto 44px;
-  line-height: 1.6;
+.soiree-inner {
+  max-width: 1100px; margin: 0 auto;
+  display: grid; grid-template-columns: 1fr 0.8fr; gap: 48px; align-items: start;
 }
-/* Légende */
-.prog-legend {
-  display: flex; justify-content: center; gap: 22px; flex-wrap: wrap;
-  margin-bottom: 36px;
+#soiree .fg-section-title { color: #F7E600; }
+#soiree .fg-section-sub { color: rgba(247,230,0,0.55); margin-bottom: 26px; }
+.soiree-card {
+  border: 2px solid rgba(247,230,0,0.3);
+  background: rgba(255,255,255,0.03);
+  padding: 20px 22px; margin-bottom: 16px;
 }
-.prog-legend span {
-  font-family: 'Inter', sans-serif; font-size: 0.74rem; font-weight: 700;
-  letter-spacing: 0.1em; text-transform: uppercase; color: rgba(255,255,255,0.7);
-  display: flex; align-items: center; gap: 8px;
-}
-.prog-legend i { width: 14px; height: 14px; display: inline-block; border: 2px solid #1A1A1A; }
-.prog-legend .lg-concert { background: #E82000; }
-.prog-legend .lg-mc { background: #F7E600; }
-.prog-legend .lg-anim { background: #1E3FA8; }
-/* Grille jours */
-.prog-grid {
-  display: grid;
-  grid-template-columns: repeat(5, 1fr);
-  gap: 14px;
-}
-@media (max-width: 1080px) { .prog-grid { grid-template-columns: repeat(3, 1fr); } }
-@media (max-width: 760px) { .prog-grid { grid-template-columns: repeat(2, 1fr); } }
-@media (max-width: 520px) { .prog-grid { grid-template-columns: 1fr; max-width: 360px; margin: 0 auto; } }
-/* Ligne épilogue sous le planning (jam de clôture) */
-.prog-epilogue {
-  margin: 22px auto 0;
-  max-width: 760px;
-  text-align: center;
-  background: rgba(255,255,255,0.06);
-  border: 2px dashed rgba(247,230,0,0.35);
-  padding: 14px 20px;
-  font-family: 'Inter', sans-serif;
-  font-size: 0.95rem;
-  color: rgba(255,255,255,0.9);
-  line-height: 1.5;
-}
-.prog-epilogue strong { color: #F7E600; font-family: 'Bebas Neue', sans-serif; letter-spacing: 0.06em; font-size: 1.1rem; }
-.prog-day {
-  background: #111;
-  border: 2px solid rgba(247,230,0,0.2);
-  display: flex; flex-direction: column;
-}
-.prog-day-head {
-  background: #F7E600;
-  color: #1A1A1A;
-  text-align: center;
-  padding: 12px 8px;
-  border-bottom: 3px solid #1A1A1A;
-}
-.prog-day-name {
+.soiree-card:hover { border-color: #F7E600; }
+.soiree-card .sc-tag {
+  display: inline-block;
   font-family: 'Bebas Neue', sans-serif;
-  font-size: 1.6rem; letter-spacing: 0.1em; line-height: 1; margin: 0;
+  font-size: 0.85rem; letter-spacing: 0.16em;
+  padding: 3px 10px; margin-bottom: 8px;
 }
-.prog-day-date {
-  font-family: 'Inter', sans-serif; font-size: 0.72rem; font-weight: 700;
-  letter-spacing: 0.16em; text-transform: uppercase; margin: 3px 0 0;
-}
-.prog-slots { padding: 8px 10px 14px; display: flex; flex-direction: column; }
-.prog-slot {
-  display: flex; gap: 10px; align-items: baseline;
-  padding: 10px 4px;
-  border-bottom: 1px solid rgba(255,255,255,0.08);
-}
-.prog-slot:last-child { border-bottom: none; }
-.prog-time {
+.sc-concert { background: #E82000; color: #fff; }
+.sc-bal     { background: #1E3FA8; color: #fff; }
+.soiree-card h3 {
   font-family: 'Bebas Neue', sans-serif;
-  font-size: 1.1rem; letter-spacing: 0.05em;
-  color: #F7E600; flex-shrink: 0; min-width: 46px;
+  font-size: clamp(1.5rem, 3.4vw, 2rem);
+  letter-spacing: 0.05em; color: #F7E600;
+  margin: 0 0 6px; line-height: 1.05;
 }
-.prog-event { font-family: 'Inter', sans-serif; line-height: 1.35; }
-.prog-event .ev-name {
-  font-size: 0.92rem; font-weight: 700; color: #fff; display: block;
+.soiree-card p {
+  font-family: 'Inter', sans-serif;
+  font-size: 0.93rem; line-height: 1.7;
+  color: rgba(255,255,255,0.78); margin: 0;
 }
-.prog-event .ev-tag {
-  font-family: 'Inter', sans-serif; font-size: 0.62rem; font-weight: 700;
-  letter-spacing: 0.12em; text-transform: uppercase; display: inline-block;
-  margin-top: 3px; padding: 1px 7px; line-height: 1.5;
+.soiree-card p strong { color: #fff; }
+.soiree-onsite {
+  display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin-top: 22px;
 }
-.ev-tag.t-concert { background: #E82000; color: #fff; }
-.ev-tag.t-mc { background: #F7E600; color: #1A1A1A; }
-.ev-tag.t-anim { background: #1E3FA8; color: #fff; }
-.prog-subhead {
-  font-family: 'Inter', sans-serif; font-size: 0.62rem; font-weight: 700;
-  letter-spacing: 0.16em; text-transform: uppercase; color: rgba(247,230,0,0.55);
-  margin: 8px 4px 2px; padding-top: 8px;
-  border-top: 1px dashed rgba(247,230,0,0.2);
+.soiree-onsite div {
+  background: #F7E600; color: #1A1A1A;
+  border: 2px solid #F7E600;
+  padding: 14px 12px; text-align: center;
 }
-.prog-slots .prog-subhead:first-child { border-top: none; padding-top: 0; }
-.prog-cta-wrap { text-align: center; margin-top: 44px; }
+.soiree-onsite .so-icon { font-size: 1.7rem; display: block; margin-bottom: 4px; }
+.soiree-onsite .so-label {
+  font-family: 'Bebas Neue', sans-serif; font-size: 1.15rem;
+  letter-spacing: 0.08em; display: block; line-height: 1.1;
+}
+.soiree-onsite .so-text {
+  font-family: 'Inter', sans-serif; font-size: 0.78rem; font-weight: 700;
+  line-height: 1.45; display: block; margin-top: 4px;
+}
+.soiree-bd img {
+  width: 100%; height: auto; display: block;
+  border: 3px solid #F7E600;
+  transform: rotate(-1deg);
+  margin: 0 !important;
+}
+.soiree-bd p {
+  font-family: 'Inter', sans-serif; font-size: 0.75rem;
+  letter-spacing: 0.12em; text-transform: uppercase;
+  color: rgba(255,255,255,0.35); text-align: center; margin: 14px 0 0;
+}
+@media (max-width: 860px) {
+  .soiree-inner { grid-template-columns: 1fr; }
+  .soiree-bd { max-width: 420px; margin: 0 auto; }
+}
+@media (max-width: 520px) {
+  .soiree-onsite { grid-template-columns: 1fr; }
+}
+
+/* ═══════════════════════════════════
+   INITIATION AU CALL (fond jaune)
+═══════════════════════════════════ */
+#call {
+  background: #F7E600; color: #1A1A1A;
+  padding: 70px 24px;
+  border-bottom: 4px solid #1A1A1A;
+  text-align: center;
+}
+.call-inner { max-width: 760px; margin: 0 auto; }
+#call .fg-section-sub { color: #E82000; opacity: 1; margin-bottom: 10px; }
+.call-when {
+  display: inline-block;
+  background: #1A1A1A; color: #F7E600;
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: clamp(1.4rem, 4vw, 2.1rem);
+  letter-spacing: 0.08em; line-height: 1;
+  padding: 12px 22px; margin: 10px 0 24px;
+  border: 3px solid #1A1A1A;
+  box-shadow: 5px 5px 0 #E82000;
+}
+.call-text {
+  font-family: 'Inter', sans-serif;
+  font-size: 1.05rem; line-height: 1.75;
+  margin: 0 auto 18px; max-width: 620px;
+}
+.call-text strong { color: #E82000; }
+.call-contact {
+  font-family: 'Inter', sans-serif; font-size: 0.92rem; font-weight: 700;
+  margin: 0;
+}
+.call-contact a { color: #1E3FA8; }
+
+/* ═══════════════════════════════════
+   ÉDITION 2027 (fond noir)
+═══════════════════════════════════ */
+#edition-2027 {
+  background: #1A1A1A; color: #fff;
+  padding: 80px 24px;
+  border-bottom: 4px solid #1A1A1A;
+  text-align: center;
+}
+#edition-2027 .fg-section-sub { color: #E82000; opacity: 1; margin-bottom: 10px; }
+#edition-2027 .fg-section-title { color: #F7E600; }
+.ed27-dates {
+  display: inline-block;
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: clamp(2.4rem, 9vw, 5.4rem);
+  letter-spacing: 0.04em; line-height: 1;
+  color: #1A1A1A; background: #F7E600;
+  border: 4px solid #F7E600;
+  box-shadow: 8px 8px 0 #E82000;
+  padding: 14px 28px 10px;
+  margin: 18px 0 30px;
+  transform: rotate(-1deg);
+}
+.ed27-text {
+  font-family: 'Inter', sans-serif;
+  font-size: 1.05rem; font-weight: 700; line-height: 1.7;
+  color: rgba(255,255,255,0.94); margin: 0 auto 8px; max-width: 560px;
+}
+.ed27-text-sub {
+  font-family: 'Inter', sans-serif; font-size: 0.9rem;
+  color: rgba(255,255,255,0.7); margin: 0 auto 30px;
+}
+.ed27-text-sub a { color: #F7E600; }
+
+/* ═══════════════════════════════════
+   ARCHIVES 2026 (teaser, fond noir)
+═══════════════════════════════════ */
+#archives {
+  background: #1A1A1A; color: #fff;
+  padding: 70px 24px 80px;
+  border-bottom: 4px solid #F7E600;
+  text-align: center;
+}
+#archives .fg-section-title { color: #F7E600; }
+#archives .fg-section-sub { color: rgba(247,230,0,0.55); margin-bottom: 14px; }
+.arch-teaser-text {
+  font-family: 'Inter', sans-serif; font-size: 1rem; line-height: 1.7;
+  color: rgba(255,255,255,0.75); max-width: 620px; margin: 0 auto 32px;
+}
+.arch-teaser-text strong { color: #F7E600; }
+.arch-strip {
+  display: grid; grid-template-columns: repeat(6, 1fr); gap: 4px;
+  max-width: 1000px; margin: 0 auto 34px;
+}
+.arch-strip a {
+  display: block; aspect-ratio: 3/4; overflow: hidden;
+  border: 2px solid rgba(247,230,0,0.15); line-height: 0;
+  transition: border-color 0.2s;
+}
+.arch-strip a:hover { border-color: #F7E600; }
+.arch-strip img {
+  width: 100%; height: 100%; object-fit: cover; object-position: top center;
+  margin: 0 !important; transition: transform 0.4s ease;
+}
+.arch-strip a:hover img { transform: scale(1.05); }
+@media (max-width: 768px) { .arch-strip { grid-template-columns: repeat(3, 1fr); } }
 </style>
 
-  <div class="prog-inner">
-    <div class="prog-header">
-      <p class="fg-section-sub">Cinq jours de musique</p>
-      <h2 class="fg-section-title">Programme</h2>
+<!-- ═══════════════════════════
+     HERO — BAL FOIX GRASS · VENDREDI 11 DÉCEMBRE 2026
+═══════════════════════════ -->
+<section id="bal" style="scroll-margin-top: 64px;">
+  <div class="bal-grid">
+    <div class="bal-info">
+      <span class="bal-kicker">FoixGrass présente</span>
+      <h1 class="bal-title">Bal Foix Grass</h1>
+
+      <div class="bal-when">
+        <span class="bal-when-day">Vendredi 11 décembre</span>
+        <span class="bal-when-hour">Dès 19h30</span>
+      </div>
+      <p class="bal-lieu">📍 Salle des fêtes de Ganac · Ariège (09)</p>
+
+      <ul class="bal-lineup">
+        <li>
+          <span class="bl-tag">Concert</span>
+          <span class="bl-name">Lazy Grass String Band</span>
+        </li>
+        <li>
+          <span class="bl-tag">Bal Old-Time avec maître de danse</span>
+          <span class="bl-name">Caller : Darius</span>
+          <span class="bl-sub">Venu tout droit de Bruxelles</span>
+        </li>
+      </ul>
+
+      <p class="bal-price">Entrée <strong>10 €</strong> · <strong>6 €</strong> tarif réduit</p>
+      <p class="bal-plus">
+        🍲 Restauration · 🍺 Buvette · 🔥 Braséros<br>
+        ➕ <a href="#call">Samedi 12 décembre · 15h : Initiation au Call</a>
+      </p>
+
+      <div class="bal-ctas">
+        <a href="#soiree" class="fg-btn fg-btn-primary">🎻 La soirée</a>
+        <a href="#infos" class="fg-btn fg-btn-secondary">📍 Infos pratiques</a>
+      </div>
     </div>
-    <p class="prog-note">
-      Le programme complet du festival, du mercredi 19 au dimanche 23 août 2026, à la salle des fêtes de Ganac. Horaires donnés à titre indicatif, susceptibles d'ajustements.
-    </p>
 
-    <div class="prog-legend">
-      <span><i class="lg-concert"></i> Concerts</span>
-      <span><i class="lg-mc"></i> Masterclasses</span>
-      <span><i class="lg-anim"></i> Animations</span>
-    </div>
-
-    <div class="prog-grid">
-
-      <!-- MERCREDI -->
-      <div class="prog-day">
-        <div class="prog-day-head">
-          <p class="prog-day-name">Mercredi</p>
-          <p class="prog-day-date">19 Août</p>
-          <span style="display:inline-block; margin-top:6px; background:#E82000; color:#fff; font-family:'Bebas Neue',sans-serif; font-size:0.85rem; letter-spacing:0.1em; padding:2px 12px; border:2px solid #1A1A1A;">🎉 Journée gratuite</span>
-        </div>
-        <div class="prog-slots">
-          <p class="prog-subhead">Festival Off · dans les bars de Foix</p>
-          <div class="prog-slot"><span class="prog-time">14h</span><span class="prog-event"><span class="ev-name">Toux Grass Unit &amp; Guests <span style="font-weight:400; color:rgba(255,255,255,0.55); font-size:0.8rem;">(Ariège)</span><br><span style="font-weight:400; color:rgba(255,255,255,0.55); font-size:0.8rem;">Canon Canon · cave à vin</span></span><span class="ev-tag t-concert">Concert</span></span></div>
-          <div class="prog-slot"><span class="prog-time">16h</span><span class="prog-event"><span class="ev-name">The Left Hands <span style="font-weight:400; color:rgba(255,255,255,0.55); font-size:0.8rem;">(Rennes)</span><br><span style="font-weight:400; color:rgba(255,255,255,0.55); font-size:0.8rem;">le Passe-Temps &amp; le Noï · cafés-restaurants</span></span><span class="ev-tag t-concert">Concert</span></span></div>
-          <div class="prog-slot"><span class="prog-time">19h</span><span class="prog-event"><span class="ev-name">The Jake Braunecker Band <span style="font-weight:400; color:rgba(255,255,255,0.55); font-size:0.8rem;">(Toulouse / USA)</span><br><span style="font-weight:400; color:rgba(255,255,255,0.55); font-size:0.8rem;">Brasserie de la Fourche · bar</span></span><span class="ev-tag t-concert">Concert</span></span></div>
-          <div class="prog-slot"><span class="prog-time">21h</span><span class="prog-event"><span class="ev-name">Ashlee Watkins &amp; Andrew Small <span style="font-weight:400; color:rgba(255,255,255,0.55); font-size:0.8rem;">(Virginie, USA)</span><br><span style="font-weight:400; color:rgba(255,255,255,0.55); font-size:0.8rem;">Brasserie de la Fourche · bar</span></span><span class="ev-tag t-concert">Concert</span></span></div>
-        </div>
-      </div>
-
-      <!-- JEUDI -->
-      <div class="prog-day">
-        <div class="prog-day-head">
-          <p class="prog-day-name">Jeudi</p>
-          <p class="prog-day-date">20 Août</p>
-        </div>
-        <div class="prog-slots">
-          <p class="prog-subhead">Concerts</p>
-          <div class="prog-slot"><span class="prog-time">16h</span><span class="prog-event"><span class="ev-name">Rural Singers</span><span class="ev-tag t-concert">Concert</span></span></div>
-          <div class="prog-slot"><span class="prog-time">19h</span><span class="prog-event"><span class="ev-name">Baked Beans</span><span class="ev-tag t-concert">Concert</span></span></div>
-          <div class="prog-slot"><span class="prog-time">21h</span><span class="prog-event"><span class="ev-name">Ashlee Watkins &amp; Andrew Small</span><span class="ev-tag t-concert">Concert</span></span></div>
-        </div>
-      </div>
-
-      <!-- VENDREDI -->
-      <div class="prog-day">
-        <div class="prog-day-head">
-          <p class="prog-day-name">Vendredi</p>
-          <p class="prog-day-date">21 Août</p>
-        </div>
-        <div class="prog-slots">
-          <p class="prog-subhead">Masterclasses</p>
-          <div class="prog-slot"><span class="prog-time">10h30</span><span class="prog-event"><span class="ev-name">Mandoline — Andrew Small<br>Banjo old-time — Ashlee Watkins</span><span class="ev-tag t-mc">Masterclass</span></span></div>
-          <div class="prog-slot"><span class="prog-time">13h30</span><span class="prog-event"><span class="ev-name">Harmonies vocales en duo — Watkins &amp; Small</span><span class="ev-tag t-mc">Masterclass</span></span></div>
-          <p class="prog-subhead">Concerts</p>
-          <div class="prog-slot"><span class="prog-time">12h</span><span class="prog-event"><span class="ev-name">Bluegrass Fire</span><span class="ev-tag t-concert">Concert</span></span></div>
-          <div class="prog-slot"><span class="prog-time">14h30</span><span class="prog-event"><span class="ev-name">Stella Might Come</span><span class="ev-tag t-concert">Concert</span></span></div>
-          <div class="prog-slot"><span class="prog-time">17h</span><span class="prog-event"><span class="ev-name">Dear A.</span><span class="ev-tag t-concert">Concert</span></span></div>
-          <div class="prog-slot"><span class="prog-time">19h</span><span class="prog-event"><span class="ev-name">La Famille Ginger</span><span class="ev-tag t-concert">Concert</span></span></div>
-          <div class="prog-slot"><span class="prog-time">21h30</span><span class="prog-event"><span class="ev-name">Dirk &amp; Amélia Powell · Nadine Landry &amp; Sammy Lind</span><span class="ev-tag t-concert">Concert</span></span></div>
-        </div>
-      </div>
-
-      <!-- SAMEDI -->
-      <div class="prog-day">
-        <div class="prog-day-head">
-          <p class="prog-day-name">Samedi</p>
-          <p class="prog-day-date">22 Août</p>
-        </div>
-        <div class="prog-slots">
-          <p class="prog-subhead">Masterclasses</p>
-          <div class="prog-slot"><span class="prog-time">10h30</span><span class="prog-event"><span class="ev-name">Accordéon cajun — Dirk Powell<br>Guitare — Amélia Powell<br>Fiddle old-time — Sammy Lind<br>Contrebasse — Nadine Landry<br>Banjo bluegrass — Rens Buijtels</span><span class="ev-tag t-mc">Masterclasses</span></span></div>
-          <div class="prog-slot"><span class="prog-time">13h30</span><span class="prog-event"><span class="ev-name">Chant — Zoe Basha<br>Guitare bluegrass (flatpick) — Lily Sheehann</span><span class="ev-tag t-mc">Masterclasses</span></span></div>
-          <p class="prog-subhead">Concerts</p>
-          <div class="prog-slot"><span class="prog-time">12h</span><span class="prog-event"><span class="ev-name">Tin Pot</span><span class="ev-tag t-concert">Concert</span></span></div>
-          <div class="prog-slot"><span class="prog-time">14h30</span><span class="prog-event"><span class="ev-name">Doblo Mountain Boys</span><span class="ev-tag t-concert">Concert</span></span></div>
-          <div class="prog-slot"><span class="prog-time">17h</span><span class="prog-event"><span class="ev-name">Sweet Potato Vine</span><span class="ev-tag t-concert">Concert</span></span></div>
-          <div class="prog-slot"><span class="prog-time">19h</span><span class="prog-event"><span class="ev-name">Dublin Country Club</span><span class="ev-tag t-concert">Concert</span></span></div>
-          <div class="prog-slot"><span class="prog-time">21h</span><span class="prog-event"><span class="ev-name">Bal Old-Time puis Bal Cajun</span><span class="ev-tag t-anim">Bal</span></span></div>
-        </div>
-      </div>
-
-      <!-- DIMANCHE -->
-      <div class="prog-day">
-        <div class="prog-day-head">
-          <p class="prog-day-name">Dimanche</p>
-          <p class="prog-day-date">23 Août</p>
-          <span style="display:inline-block; margin-top:6px; background:#E82000; color:#fff; font-family:'Bebas Neue',sans-serif; font-size:0.85rem; letter-spacing:0.1em; padding:2px 12px; border:2px solid #1A1A1A;">🎉 Journée gratuite</span>
-        </div>
-        <div class="prog-slots">
-          <p class="prog-subhead">Masterclass</p>
-          <div class="prog-slot"><span class="prog-time">10h30</span><span class="prog-event"><span class="ev-name">Style &amp; répertoire old-time de Virginie du Sud-Ouest — Watkins &amp; Small<br><span style="font-weight:400; color:rgba(255,255,255,0.55); font-size:0.8rem;">1h, ouvert à tous les instruments de string band · gratuit</span></span><span class="ev-tag t-mc">Masterclass</span></span></div>
-          <p class="prog-subhead">Animations</p>
-          <div class="prog-slot"><span class="prog-time">11h30</span><span class="prog-event"><span class="ev-name">Gospel / Singing session</span><span class="ev-tag t-anim">Animation</span></span></div>
-          <div class="prog-slot"><span class="prog-time">13h</span><span class="prog-event"><span class="ev-name">Loto</span><span class="ev-tag t-anim">Animation</span></span></div>
-          <div class="prog-slot"><span class="prog-time">15h</span><span class="prog-event"><span class="ev-name">Scène ouverte</span><span class="ev-tag t-anim">Animation</span></span></div>
-          <div class="prog-slot"><span class="prog-time">17h</span><span class="prog-event"><span class="ev-name">Bluegrass Club de Toulouse</span><span class="ev-tag t-concert">Concert</span></span></div>
-        </div>
-      </div>
-
-    </div><!-- /prog-grid -->
-
-    <p class="prog-epilogue">
-      🍻 <strong>Lundi 24 août · 19h</strong> — Grosse jam de clôture du festival à la Brasserie de la Fourche.
-    </p>
-
-    <div class="prog-cta-wrap">
-      <a href="#billetterie" class="fg-btn fg-btn-yellow">🎟 Réserver mes billets</a>
+    <div class="bal-poster">
+      <img src="img/bal-2026-affiche.jpg" alt="Affiche du Bal Foix Grass — Concert Lazy Grass String Band et Bal Old-Time, salle des fêtes de Ganac, vendredi 11 décembre" width="900" height="1273">
     </div>
   </div>
+</section>
+
+<!-- ═══════════════════════════
+     LA SOIRÉE
+═══════════════════════════ -->
+<section id="soiree" style="scroll-margin-top: 64px;">
+  <div class="soiree-inner">
+    <div>
+      <p class="fg-section-sub">Vendredi 11 décembre · dès 19h30</p>
+      <h2 class="fg-section-title">La Soirée</h2>
+
+      <div class="soiree-card">
+        <span class="sc-tag sc-concert">Concert</span>
+        <h3>Lazy Grass String Band</h3>
+        <p>On ouvre la soirée en musique avec un concert de <strong>Lazy Grass String Band</strong>.</p>
+      </div>
+
+      <div class="soiree-card">
+        <span class="sc-tag sc-bal">Bal</span>
+        <h3>Bal Old-Time · Caller Darius (Bruxelles)</h3>
+        <p>Un vrai <strong>bal trad américain</strong> avec maître de danse : Darius, caller venu de Bruxelles, annonce les pas pendant que l'orchestre joue. <strong>Pas besoin de savoir danser</strong> — il suffit de suivre le call !</p>
+      </div>
+
+      <div class="soiree-onsite">
+        <div>
+          <span class="so-icon">🍲</span>
+          <span class="so-label">Restauration</span>
+          <span class="so-text">par les nouveaux repreneurs du bar de Ganac</span>
+        </div>
+        <div>
+          <span class="so-icon">🍺</span>
+          <span class="so-label">Buvette</span>
+          <span class="so-text">bières locales, vin de Canon Canon &amp; softs</span>
+        </div>
+        <div>
+          <span class="so-icon">🔥</span>
+          <span class="so-label">Braséros</span>
+          <span class="so-text">pour se réchauffer</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="soiree-bd">
+      <img src="img/bal-2026-bd.jpg" alt="BD : « Y'a un bal à Ganac le 11 décembre ! »" loading="lazy" width="905" height="1280">
+      <p>Y'a un bal à Ganac le 11 décembre !</p>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════
+     INITIATION AU CALL — SAMEDI 12 DÉCEMBRE
+═══════════════════════════ -->
+<section id="call" style="scroll-margin-top: 64px;">
+  <div class="call-inner">
+    <p class="fg-section-sub">Le lendemain du bal</p>
+    <h2 class="fg-section-title">Initiation au Call</h2>
+    <span class="call-when">Samedi 12 décembre · 15h</span>
+    <p class="call-text">
+      Vous avez toujours rêvé d'être celui ou celle qui <strong>appelle les pas de danse pendant le bal</strong> ? Darius propose une initiation au call pour toutes les personnes intéressées.
+    </p>
+    <p class="call-contact">Infos : <a href="mailto:foixgrass@gmail.com">foixgrass@gmail.com</a></p>
+  </div>
+</section>
+
+<!-- ═══════════════════════════
+     INFOS PRATIQUES — BAL DU 11 DÉCEMBRE
+═══════════════════════════ -->
+<section id="infos" style="scroll-margin-top: 64px;">
+  <div class="infos-inner">
+    <div class="infos-header">
+      <p class="fg-section-sub">Bal du 11 décembre</p>
+      <h2 class="fg-section-title">Infos Pratiques</h2>
+    </div>
+
+    <div class="infos-grid">
+
+      <div class="info-card">
+        <span class="info-card-icon">📅</span>
+        <span class="info-card-label">Quand</span>
+        <span class="info-card-value">Vendredi 11 décembre 2026<br>dès 19h30</span>
+      </div>
+
+      <div class="info-card">
+        <span class="info-card-icon">📍</span>
+        <span class="info-card-label">Lieu</span>
+        <span class="info-card-value">Salle des fêtes de Ganac<br>Ganac, Ariège (09)</span>
+      </div>
+
+      <div class="info-card">
+        <span class="info-card-icon">🚗</span>
+        <span class="info-card-label">Accès</span>
+        <span class="info-card-value">À 10 min de Foix<br>Route de Foix — D117</span>
+      </div>
+
+      <div class="info-card">
+        <span class="info-card-icon">🎟</span>
+        <span class="info-card-label">Entrée</span>
+        <span class="info-card-value">10 € · 6 € tarif réduit</span>
+      </div>
+
+      <div class="info-card">
+        <span class="info-card-icon">🍲</span>
+        <span class="info-card-label">Sur place</span>
+        <span class="info-card-value">Restauration · Buvette<br>Braséros</span>
+      </div>
+
+      <div class="info-card">
+        <span class="info-card-icon">📧</span>
+        <span class="info-card-label">Contact</span>
+        <span class="info-card-value"><a href="mailto:foixgrass@gmail.com" style="color:#F7E600; word-break:break-all;">foixgrass@gmail.com</a></span>
+      </div>
+
+      <div class="info-card">
+        <span class="info-card-icon">📰</span>
+        <span class="info-card-label">Contact Presse</span>
+        <span class="info-card-value"><a href="mailto:communication.foixgrass@ik.me" style="color:#F7E600; word-break:break-all;">communication.foixgrass@ik.me</a></span>
+      </div>
+
+    </div><!-- /infos-grid -->
+  </div>
+</section>
+
+<!-- ═══════════════════════════
+     ÉDITION 2027
+═══════════════════════════ -->
+<section id="edition-2027" style="scroll-margin-top: 64px;">
+  <p class="fg-section-sub">Save the date</p>
+  <h2 class="fg-section-title">FoixGrass Festival 2027</h2>
+  <div class="ed27-dates">18 → 22 Août 2027</div>
+  <p class="ed27-text">Le festival revient du 18 au 22 août 2027.</p>
+  <p class="ed27-text-sub">Plus d'infos à venir pendant l'année · suivez-nous sur <a href="https://www.instagram.com/foixgrass" target="_blank" rel="noopener">Instagram</a> et <a href="https://www.facebook.com/foixgrass" target="_blank" rel="noopener">Facebook</a></p>
+  <a href="#don" class="fg-btn fg-btn-yellow">❤️ Soutenir l'édition 2027</a>
 </section>
 
 <!-- ═══════════════════════════
@@ -1968,7 +1127,7 @@ document.querySelectorAll('.artiste-card').forEach(function(c) {
     <h2 class="fg-section-title">Faire un Don</h2>
 
     <p class="don-text">
-      FoixGrass est une <strong>première édition</strong> portée par une association locale, sans trésorerie de départ. Sono, lumières, hébergement, assurances, signalétique, nourriture, boissons, gobelets… les frais s'accumulent bien avant que la billetterie ne rentre. <strong>Chaque don, même modeste, compte vraiment.</strong>
+      FoixGrass est porté par une association locale de bénévoles. Après la première édition d'août 2026, on prépare déjà les bals de l'hiver et l'édition 2027 : sono, lumières, hébergement des artistes, assurances, signalétique, nourriture, boissons, gobelets… les frais s'accumulent bien avant que la billetterie ne rentre. <strong>Chaque don, même modeste, compte vraiment.</strong>
     </p>
 
     <!-- Widget don HelloAsso — code officiel HelloAsso (intégration site) -->
@@ -1988,206 +1147,24 @@ document.querySelectorAll('.artiste-card').forEach(function(c) {
 </section>
 
 <!-- ═══════════════════════════
-     INFOS PRATIQUES
+     ARCHIVES — ÉDITION 2026 (teaser → /edition-2026/)
 ═══════════════════════════ -->
-<section id="infos" style="scroll-margin-top: 64px;">
-  <div class="infos-inner">
-    <div class="infos-header">
-      <p class="fg-section-sub">Tout ce qu'il faut savoir</p>
-      <h2 class="fg-section-title">Infos Pratiques</h2>
-    </div>
-
-    <div class="infos-grid">
-
-      <div class="info-card">
-        <span class="info-card-icon">📅</span>
-        <span class="info-card-label">Dates</span>
-        <span class="info-card-value">19 · 20 · 21 · 22 · 23<br>Août 2026</span>
-      </div>
-
-      <div class="info-card">
-        <span class="info-card-icon">📍</span>
-        <span class="info-card-label">Lieu</span>
-        <span class="info-card-value">Salle des fêtes de Ganac<br>Ganac, Ariège (09)</span>
-      </div>
-
-      <div class="info-card">
-        <span class="info-card-icon">🚗</span>
-        <span class="info-card-label">Accès</span>
-        <span class="info-card-value">À 10 min de Foix<br>Route de Foix — D117</span>
-      </div>
-
-      <div class="info-card">
-        <span class="info-card-icon">🎸</span>
-        <span class="info-card-label">Style</span>
-        <span class="info-card-value">Bluegrass · Old-Time<br>Country</span>
-      </div>
-
-      <div class="info-card">
-        <span class="info-card-icon">📧</span>
-        <span class="info-card-label">Contact</span>
-        <span class="info-card-value"><a href="mailto:foixgrass@gmail.com" style="color:#F7E600; word-break:break-all;">foixgrass@gmail.com</a></span>
-      </div>
-
-      <div class="info-card">
-        <span class="info-card-icon">📰</span>
-        <span class="info-card-label">Contact Presse</span>
-        <span class="info-card-value"><a href="mailto:communication.foixgrass@ik.me" style="color:#F7E600; word-break:break-all;">communication.foixgrass@ik.me</a></span>
-      </div>
-
-      <div class="info-card">
-        <span class="info-card-icon">🚙</span>
-        <span class="info-card-label">Covoiturage</span>
-        <span class="info-card-value">
-          <a href="https://foixgrass.festicar.io/" target="_blank" rel="noopener" style="color:#F7E600;">Site de covoiturage gratuit</a><br>
-          <span style="font-size:0.82rem; font-weight:400;">Publiez et demandez des trajets pour le festival. Pensez aussi à proposer le trajet gare de Foix → festival !</span>
-        </span>
-      </div>
-
-    </div><!-- /infos-grid -->
-
-    <!-- Hébergement -->
-    <div style="margin-top: 48px; border-top: 2px solid rgba(247,230,0,0.25); padding-top: 40px;">
-      <h3 style="font-family:'Bebas Neue',sans-serif; font-size:1.8rem; letter-spacing:0.1em; color:#F7E600; text-align:center; margin:0 0 12px;">🏕 Hébergement</h3>
-      <p style="font-family:'Inter',sans-serif; font-size:0.95rem; line-height:1.75; color:rgba(255,255,255,0.85); text-align:center; max-width:620px; margin:0 auto 16px;">
-        Un <strong style="color:#F7E600;">camping rustique vous attend à 10 min à pied du festival</strong>, ouvert dès le mercredi. Sur place : <strong style="color:#F7E600;">jam possible toute la nuit</strong> ! Si vous préférez un peu de confort, les campings et gîtes des alentours sont aussi à votre disposition.
-      </p>
-      <p style="font-family:'Inter',sans-serif; font-size:0.85rem; line-height:1.7; color:rgba(255,255,255,0.55); text-align:center; max-width:620px; margin:0 auto 28px;">
-        Pensez à réserver à l'avance — l'Ariège en août, c'est très demandé !
-      </p>
-      <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(240px,1fr)); gap:16px; max-width:900px; margin:0 auto;">
-
-        <div style="background:rgba(0,0,0,0.35); border:2px solid rgba(247,230,0,0.3); padding:20px;">
-          <p style="font-family:'Bebas Neue',sans-serif; font-size:1.1rem; letter-spacing:0.1em; color:#F7E600; margin:0 0 8px;">Camping Municipal de Cos</p>
-          <p style="font-family:'Inter',sans-serif; font-size:0.85rem; color:rgba(255,255,255,0.8); line-height:1.6; margin:0;">
-            2 Route de la Plane de Caussou, 09000 Cos<br>
-            📞 <a href="tel:0671181038" style="color:#F7E600;">06 71 18 10 38</a><br>
-            🌐 <a href="http://camping-municipal-cos09.fr" target="_blank" rel="noopener" style="color:#F7E600;">camping-municipal-cos09.fr</a>
-          </p>
-        </div>
-
-        <div style="background:rgba(0,0,0,0.35); border:2px solid rgba(247,230,0,0.3); padding:20px;">
-          <p style="font-family:'Bebas Neue',sans-serif; font-size:1.1rem; letter-spacing:0.1em; color:#F7E600; margin:0 0 8px;">Camping La Roucateille</p>
-          <p style="font-family:'Inter',sans-serif; font-size:0.85rem; color:rgba(255,255,255,0.8); line-height:1.6; margin:0;">
-            15 rue du Pradal, 09330 Montgaillard<br>
-            📞 <a href="tel:0561640592" style="color:#F7E600;">05 61 64 05 92</a><br>
-            📧 <a href="mailto:info@roucateille.com" style="color:#F7E600;">info@roucateille.com</a><br>
-            🌐 <a href="http://camping-roucateille.com" target="_blank" rel="noopener" style="color:#F7E600;">camping-roucateille.com</a>
-          </p>
-        </div>
-
-        <div style="background:rgba(0,0,0,0.35); border:2px solid rgba(247,230,0,0.3); padding:20px;">
-          <p style="font-family:'Bebas Neue',sans-serif; font-size:1.1rem; letter-spacing:0.1em; color:#F7E600; margin:0 0 8px;">Camping du Lac — Foix</p>
-          <p style="font-family:'Inter',sans-serif; font-size:0.85rem; color:rgba(255,255,255,0.8); line-height:1.6; margin:0;">
-            Quartier Labarre, 09000 Foix<br>
-            🌐 <a href="http://vap-camping.fr" target="_blank" rel="noopener" style="color:#F7E600;">vap-camping.fr</a>
-          </p>
-        </div>
-
-      </div>
-    </div>
-
+<section id="archives" style="scroll-margin-top: 64px;">
+  <p class="fg-section-sub">Archives</p>
+  <h2 class="fg-section-title">Édition 2026</h2>
+  <p class="arch-teaser-text">
+    Du 19 au 23 août 2026 à Ganac : <strong>12 groupes</strong>, <strong>11 masterclasses</strong> et cinq jours de bluegrass, old-time, cajun et country. Revivez la première édition de FoixGrass.
+  </p>
+  <div class="arch-strip">
+    <a href="/edition-2026/#artistes" title="Ashlee Watkins &amp; Andrew Small"><img src="img/archives-2026/ashlee-andrew.jpg" alt="Ashlee Watkins &amp; Andrew Small" loading="lazy"></a>
+    <a href="/edition-2026/#artistes" title="Powell · Landry · Lind"><img src="img/archives-2026/powell-landry-lind.jpg" alt="Powell · Landry · Lind" loading="lazy"></a>
+    <a href="/edition-2026/#artistes" title="La Famille Ginger"><img src="img/archives-2026/la-famille-ginger.jpg" alt="La Famille Ginger" loading="lazy"></a>
+    <a href="/edition-2026/#artistes" title="Baked Beans"><img src="img/archives-2026/baked-beans.jpg" alt="Baked Beans" loading="lazy"></a>
+    <a href="/edition-2026/#artistes" title="Dublin Country Club"><img src="img/archives-2026/dublin-country-club.jpg" alt="Dublin Country Club" loading="lazy"></a>
+    <a href="/edition-2026/#artistes" title="Sweet Potato Vine"><img src="img/archives-2026/sweet-potato-vine.jpg" alt="Sweet Potato Vine" loading="lazy"></a>
   </div>
-</section>
-
-<!-- ═══════════════════════════
-     BILLETTERIE
-═══════════════════════════ -->
-<section id="billetterie" style="scroll-margin-top: 64px;">
-  <div class="billetterie-inner">
-    <p class="fg-section-sub">Réserver sa place</p>
-    <h2 class="fg-section-title">Billetterie</h2>
-
-    <!-- Tarifs : Pass 1 Jour & Masterclasses -->
-    <div style="margin: 0 auto 36px; max-width: 640px; border: 2px dashed rgba(247,230,0,0.4); padding: 28px 32px; background: rgba(0,0,0,0.2);">
-      <p style="font-family:'Bebas Neue',sans-serif; font-size:1rem; letter-spacing:0.2em; color:rgba(247,230,0,0.6); text-transform:uppercase; margin:0 0 18px;">Nos tarifs</p>
-
-      <div style="display:flex; gap:24px; justify-content:center; flex-wrap:wrap; margin-bottom:18px;">
-
-        <div style="text-align:center;">
-          <p style="font-family:'Bebas Neue',sans-serif; font-size:1rem; letter-spacing:0.12em; color:#fff; margin:0 0 4px;">Pass 1 Jour</p>
-          <p style="font-family:'Bebas Neue',sans-serif; font-size:2rem; color:#F7E600; line-height:1; margin:0 0 2px;">18 € <span style="font-size:1.6rem; color:#F7E600;">/ 12 €</span></p>
-          <p style="font-family:'Inter',sans-serif; font-size:0.75rem; color:rgba(255,255,255,0.5); margin:0;">plein tarif / réduit &amp; Ariège</p>
-        </div>
-
-        <div style="width:1px; background:rgba(247,230,0,0.2); flex-shrink:0;"></div>
-
-        <div style="text-align:center;">
-          <p style="font-family:'Bebas Neue',sans-serif; font-size:1rem; letter-spacing:0.12em; color:#fff; margin:0 0 4px;">Masterclasses</p>
-          <p style="font-family:'Bebas Neue',sans-serif; font-size:2rem; color:#F7E600; line-height:1; margin:0 0 2px;">20 €</p>
-          <p style="font-family:'Inter',sans-serif; font-size:0.75rem; color:rgba(255,255,255,0.5); margin:0;">tarif unique</p>
-        </div>
-
-      </div>
-
-      <p style="font-family:'Inter',sans-serif; font-size:0.78rem; color:rgba(255,255,255,0.45); margin:0; font-style:italic;">
-        Tarif réduit sans justificatif — accessible à toute personne qui en ressent le besoin.
-      </p>
-    </div>
-
-    <!-- Accès rapide aux deux billetteries -->
-    <div style="display:flex; gap:16px; justify-content:center; flex-wrap:wrap; margin:0 auto 44px;">
-      <a href="#billetterie-festival" class="fg-btn fg-btn-yellow" style="font-size:1.15rem; padding:14px 30px; line-height:1.25;">🎟 Entrée Festival<br><span style="font-size:0.7rem; letter-spacing:0.08em;">Pass 3 jours &amp; Pass 1 jour</span></a>
-      <a href="#billetterie-masterclasses" class="fg-btn fg-btn-yellow" style="font-size:1.15rem; padding:14px 30px; line-height:1.25;">🎓 Masterclasses<br><span style="font-size:0.7rem; letter-spacing:0.08em;">Ateliers avec les artistes</span></a>
-    </div>
-
-    <h3 id="billetterie-festival" style="scroll-margin-top: 64px; font-family:'Bebas Neue',sans-serif; font-size:1.7rem; letter-spacing:0.1em; color:#F7E600; margin:0 0 16px;">🎟 Pass Festival &amp; Pass 1 Jour</h3>
-    <div style="max-width: 700px; margin: 0 auto 24px; border: 3px solid #1A1A1A;">
-      <iframe
-        id="haWidget"
-        allowtransparency="true"
-        allow="payment"
-        scrolling="auto"
-        src="https://www.helloasso.com/associations/foixgrass/evenements/foixgrass-festival/widget"
-        style="width: 100%; height: 750px; min-height: 600px; border: none; display: block;">
-      </iframe>
-    </div>
-    <script>
-    window.addEventListener('message', function(e) {
-      if (e.origin !== 'https://www.helloasso.com') return;
-      try {
-        var d = (typeof e.data === 'string') ? JSON.parse(e.data) : e.data;
-        var h = d && (d.height || d.data && d.data.height);
-        if (h && h > 100) {
-          var el = document.getElementById('haWidget');
-          if (el) el.style.height = h + 'px';
-        }
-      } catch(err) {}
-    });
-    </script>
-    <a href="https://www.helloasso.com/associations/foixgrass/evenements/foixgrass-festival" target="_blank" rel="noopener" class="fg-btn fg-btn-secondary" style="font-size:1.2rem; padding: 14px 36px;">
-      🎟 Ouvrir la billetterie sur HelloAsso
-    </a>
-    <p style="margin-top: 16px; font-size: 0.88rem; color: rgba(255,255,255,0.6);">
-      Paiement sécurisé via HelloAsso
-    </p>
-
-    <!-- Séparateur -->
-    <div style="height:2px; background:rgba(247,230,0,0.25); max-width:520px; margin:56px auto 40px;"></div>
-
-    <!-- Billetterie Masterclasses -->
-    <div id="billetterie-masterclasses" style="scroll-margin-top: 64px;">
-      <h3 style="font-family:'Bebas Neue',sans-serif; font-size:1.7rem; letter-spacing:0.1em; color:#F7E600; margin:0 0 8px;">🎓 Masterclasses</h3>
-      <p style="font-family:'Inter',sans-serif; font-size:0.9rem; color:rgba(255,255,255,0.7); max-width:560px; margin:0 auto 20px; line-height:1.6;">
-        20 € par masterclass · places limitées. Réservez votre atelier avec les artistes invités (vendredi, samedi &amp; dimanche).
-      </p>
-      <div style="max-width: 700px; margin: 0 auto 24px; border: 3px solid #1A1A1A;">
-        <iframe
-          id="haWidgetMc"
-          allowtransparency="true"
-          allow="payment"
-          scrolling="auto"
-          src="https://www.helloasso.com/associations/foixgrass/evenements/masterclasses-foixgrass/widget"
-          style="width: 100%; height: 750px; min-height: 600px; border: none; display: block;">
-        </iframe>
-      </div>
-      <a href="https://www.helloasso.com/associations/foixgrass/evenements/masterclasses-foixgrass" target="_blank" rel="noopener" class="fg-btn fg-btn-secondary" style="font-size:1.2rem; padding: 14px 36px;">
-        🎓 Ouvrir la billetterie masterclasses
-      </a>
-      <p style="margin-top: 16px; font-size: 0.88rem; color: rgba(255,255,255,0.6);">
-        Paiement sécurisé via HelloAsso
-      </p>
-    </div>
+  <div class="hero-ctas">
+    <a href="/edition-2026/" class="fg-btn fg-btn-yellow">Revoir l'édition 2026 →</a>
   </div>
 </section>
 

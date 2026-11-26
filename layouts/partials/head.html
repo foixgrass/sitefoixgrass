@@ -19,7 +19,7 @@
   <!-- author -->
   {{- $site_author := or site.Author.name site.Params.name site.Title -}}
   {{- if eq .Kind "page" -}}
-  <meta name="description" content="{{- .Summary -}}" />
+  <meta name="description" content="{{- .Description | default .Summary -}}" />
   <meta name="author" content="{{- or .Params.author $site_author -}}" />
   {{- else -}}
   <meta name="description" content="{{- site.Params.description | default `Festival de Bluegrass en Ariège` -}}" />
@@ -37,9 +37,9 @@
   <link rel="apple-touch-icon" href="{{- site.Params.appleTouchIcon | default `apple-touch-icon.png` | absURL -}}" />
 
   <!-- Open Graph -->
-  <meta property="og:title" content="FoixGrass Festival — Bluegrass en Ariège" />
-  <meta property="og:description" content="Festival de Bluegrass · 19–23 Août 2026 · Ganac, Ariège (09)" />
-  <meta property="og:image" content="{{- `img/logo-foixgrass.jpeg` | absURL -}}" />
+  <meta property="og:title" content="{{- if .IsHome -}}Bal Foix Grass · Ven. 11 décembre · Ganac{{- else -}}{{- .Title }} — FoixGrass Festival{{- end -}}" />
+  <meta property="og:description" content="{{- .Description | default site.Params.description -}}" />
+  <meta property="og:image" content="{{- .Params.ogimage | default `img/logo-foixgrass.jpeg` | absURL -}}" />
   <meta property="og:type" content="website" />
 
   <!-- generator -->
